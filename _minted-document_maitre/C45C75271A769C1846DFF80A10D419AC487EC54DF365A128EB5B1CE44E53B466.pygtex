@@ -1,0 +1,123 @@
+\begin{Verbatim}[commandchars=\\\{\}]
+			\PYG{n}{query\PYGZus{}q5} \PYG{o}{=} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+s2}{			SELECT ?item ?itemLabel}
+\PYG{l+s+s2}{			?genreLabel}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?altLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?autresLabels)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?typeLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?types)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?naissanceFormatee; separator=\PYGZdq{}; \PYGZdq{}) AS ?datesNaissance)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?mortFormatee; separator=\PYGZdq{}; \PYGZdq{}) AS ?datesMort)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?lieuNaissanceLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?lieuxNaissance)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?lieuMortLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?lieuxMort)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?occupationLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?occupations)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?nationaliteLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?nationalites)}
+\PYG{l+s+s2}{			?pereLabel}
+\PYG{l+s+s2}{			?mereLabel}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?frereOuSoeurLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?freresOuSoeurs)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?enfantLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?enfants)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?conjointLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?conjoints)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?elevesLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?eleves)}
+\PYG{l+s+s2}{			(GROUP\PYGZus{}CONCAT(DISTINCT ?eleveDeLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?eleveDe)}
+\PYG{l+s+s2}{			?description}
+\PYG{l+s+s2}{			WHERE }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{					VALUES ?item }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{qid\PYGZus{}values\PYGZus{}q5}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P21 ?genre.}
+\PYG{l+s+s2}{							?genre rdfs:label ?genreLabel.}
+\PYG{l+s+s2}{							FILTER(LANG(?genreLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item skos:altLabel ?altLabel.}
+\PYG{l+s+s2}{							FILTER(LANG(?altLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P31 ?type.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item p:P569 ?naissanceStatement.}
+\PYG{l+s+s2}{							?naissanceStatement psv:P569 ?naissanceNode.}
+\PYG{l+s+s2}{							?naissanceNode wikibase:timeValue ?dateNaissance.}
+\PYG{l+s+s2}{							?naissanceNode wikibase:timePrecision ?precisionNaissance.}
+\PYG{l+s+s2}{							BIND(STR(?dateNaissance) AS ?naissanceStr)}
+\PYG{l+s+s2}{							BIND(}
+\PYG{l+s+s2}{							IF(?precisionNaissance = 11,}
+\PYG{l+s+s2}{							CONCAT(SUBSTR(?naissanceStr, 9, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?naissanceStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?naissanceStr, 1, 4)),}
+\PYG{l+s+s2}{							IF(?precisionNaissance = 10,}
+\PYG{l+s+s2}{							CONCAT(SUBSTR(?naissanceStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?naissanceStr, 1, 4)),}
+\PYG{l+s+s2}{							IF(?precisionNaissance = 9,}
+\PYG{l+s+s2}{							SUBSTR(?naissanceStr, 1, 4),}
+\PYG{l+s+s2}{							\PYGZdq{}[date imprécise]\PYGZdq{}))) AS ?naissanceFormatee)}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item p:P570 ?mortStatement.}
+\PYG{l+s+s2}{							?mortStatement psv:P570 ?mortNode.}
+\PYG{l+s+s2}{							?mortNode wikibase:timeValue ?dateMort.}
+\PYG{l+s+s2}{							?mortNode wikibase:timePrecision ?precisionMort.}
+\PYG{l+s+s2}{							BIND(STR(?dateMort) AS ?mortStr)}
+\PYG{l+s+s2}{							BIND(}
+\PYG{l+s+s2}{							IF(?precisionMort = 11,}
+\PYG{l+s+s2}{							CONCAT(SUBSTR(?mortStr, 9, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?mortStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?mortStr, 1, 4)),}
+\PYG{l+s+s2}{							IF(?precisionMort = 10,}
+\PYG{l+s+s2}{							CONCAT(SUBSTR(?mortStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?mortStr, 1, 4)),}
+\PYG{l+s+s2}{							IF(?precisionMort = 9,}
+\PYG{l+s+s2}{							SUBSTR(?mortStr, 1, 4),}
+\PYG{l+s+s2}{							\PYGZdq{}[date imprécise]\PYGZdq{}))) AS ?mortFormatee)}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P19 ?lieuNaissance.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P20 ?lieuMort.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P106 ?occupation.}
+\PYG{l+s+s2}{							?occupation rdfs:label ?occupationLabel.}
+\PYG{l+s+s2}{							FILTER(LANG(?occupationLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P27 ?nationalite.}
+\PYG{l+s+s2}{							?nationalite rdfs:label ?nationaliteLabel.}
+\PYG{l+s+s2}{							FILTER(LANG(?nationaliteLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P22 ?pere.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P25 ?mere.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P3373 ?frereOuSoeur.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P40 ?enfant.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P26 ?conjoint.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P802 ?eleves.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item wdt:P1066 ?eleveDe.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							?item schema:description ?description.}
+\PYG{l+s+s2}{							FILTER(LANG(?description) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{					SERVICE wikibase:label }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{							bd:serviceParam wikibase:language \PYGZdq{}fr,mul,en\PYGZdq{}.}
+\PYG{l+s+s2}{							?type rdfs:label ?typeLabel.}
+\PYG{l+s+s2}{							?lieuNaissance rdfs:label ?lieuNaissanceLabel.}
+\PYG{l+s+s2}{							?lieuMort rdfs:label ?lieuMortLabel.}
+\PYG{l+s+s2}{							?pere rdfs:label ?pereLabel.}
+\PYG{l+s+s2}{							?mere rdfs:label ?mereLabel.}
+\PYG{l+s+s2}{							?frereOuSoeur rdfs:label ?frereOuSoeurLabel.}
+\PYG{l+s+s2}{							?enfant rdfs:label ?enfantLabel.}
+\PYG{l+s+s2}{							?conjoint rdfs:label ?conjointLabel.}
+\PYG{l+s+s2}{							?eleves rdfs:label ?elevesLabel.}
+\PYG{l+s+s2}{							?eleveDe rdfs:label ?eleveDeLabel.}
+\PYG{l+s+s2}{							?item rdfs:label ?itemLabel.}
+\PYG{l+s+s2}{					}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{			}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{			GROUP BY ?item ?itemLabel ?genreLabel ?description ?pereLabel ?mereLabel}
+\PYG{l+s+s2}{			\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\end{Verbatim}

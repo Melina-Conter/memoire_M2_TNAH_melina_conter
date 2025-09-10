@@ -1,0 +1,3323 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{ProposDatabnffr}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{A propos de data.bnf.fr}}
+      \field{urlday}{28}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://data.bnf.fr/fr/about
+      \endverb
+      \verb{url}
+      \verb https://data.bnf.fr/fr/about
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{ProposDatagouvfr}{misc}{}
+      \field{sortinit}{À}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Page à propos de data.gouv.fr}
+      \field{langid}{french}
+      \field{title}{{À propos de data.gouv.fr}}
+      \field{urlday}{7}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/CVDGBQUB/a-propos_data-gouv.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.data.gouv.fr/pages/about/a-propos_data-gouv/
+      \endverb
+      \verb{url}
+      \verb https://www.data.gouv.fr/pages/about/a-propos_data-gouv/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{Us}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This page introduces the World Wide Web Consortium, a multi-stakeholder member-organization which develops web standards in the open.}
+      \field{journaltitle}{W3C}
+      \field{langid}{english}
+      \field{title}{About us}
+      \field{urlday}{8}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/4WMZK5HW/about.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.w3.org/about/
+      \endverb
+      \verb{url}
+      \verb https://www.w3.org/about/
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{AccueilAgorha}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Accueil - {{Agorha}}}
+      \field{urlday}{27}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/3NJV3WP3/agorha.inha.fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://agorha.inha.fr/
+      \endverb
+      \verb{url}
+      \verb https://agorha.inha.fr/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{AideQuickStatementsWikidata}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Aide:{{QuickStatements}} — {{Wikidata}}}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/BHUX7HFM/fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Help:QuickStatements/fr
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Help:QuickStatements/fr
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{AnalyseTendancesMediasb}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Découvrez les traitements IA utilisés pour obtenir les résultats d'analyse des tendances médiatiques dans les journaux télévisés, sur les radios et les chaînes d'information en continu. Explorez des données détaillées en datavisualisations sur data.ina.fr.}
+      \field{langid}{french}
+      \field{title}{{Analyse des tendances Médias par l’IA - Les traitements réalisés par les outils d'intelligence artificielle utilisés sur data.ina.fr | data.ina.fr}}
+      \field{urlday}{13}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/U3GBQXJS/traitements-ia.html
+      \endverb
+      \verb{urlraw}
+      \verb https://data.ina.fr/traitements-ia
+      \endverb
+      \verb{url}
+      \verb https://data.ina.fr/traitements-ia
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{AnalyseTendancesMediasa}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Découvrez la méthodologie et les règles générales utilisées pour l’analyse des médias grâce à l’intelligence artificielle. Explorez des données détaillées en datavisualisations sur data.ina.fr.}
+      \field{langid}{french}
+      \field{title}{{Analyse des tendances Médias par l’IA - Règles générales et méthodologies pour calculer ces résultats | data.ina.fr}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/ECMNC3AJ/regles-generales.html
+      \endverb
+      \verb{urlraw}
+      \verb https://data.ina.fr/regles-generales
+      \endverb
+      \verb{url}
+      \verb https://data.ina.fr/regles-generales
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{ArticleR4221Code}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Article {{R422-1}} - {{Code}} du patrimoine}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982266
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982266
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{ArticleR4222Code}{misc}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Article {{R422-2}} - {{Code}} du patrimoine}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046359267
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046359267
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{barylaThesaurusIconographique1985}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=28da5e5b07f75e2eb7e164276d02396e}{%
+           family={Baryla},
+           familyi={B\bibinitperiod},
+           given={Christiane},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{28da5e5b07f75e2eb7e164276d02396e}
+      \strng{fullhash}{28da5e5b07f75e2eb7e164276d02396e}
+      \strng{bibnamehash}{28da5e5b07f75e2eb7e164276d02396e}
+      \strng{authorbibnamehash}{28da5e5b07f75e2eb7e164276d02396e}
+      \strng{authornamehash}{28da5e5b07f75e2eb7e164276d02396e}
+      \strng{authorfullhash}{28da5e5b07f75e2eb7e164276d02396e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{month}{1}
+      \field{title}{{Thésaurus iconographique}}
+      \field{type}{{Text}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{1985}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/8KWKCBH8/bbf-1985-02-0180-002.html
+      \endverb
+      \verb{urlraw}
+      \verb https://bbf.enssib.fr/consulter/bbf-1985-02-0180-002
+      \endverb
+      \verb{url}
+      \verb https://bbf.enssib.fr/consulter/bbf-1985-02-0180-002
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{BaseSalons}{misc}{}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labeltitlesource}{title}
+      \field{title}{Base salons}
+      \field{urlday}{6}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/2TBK6XRP/salons.musee-orsay.fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://salons.musee-orsay.fr/
+      \endverb
+      \verb{url}
+      \verb https://salons.musee-orsay.fr/
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{bermesConvergenceInteroperabiliteLapport2011}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e030e2b20e092b3fabbe90ad5fc15c0d}{%
+           family={Bermès},
+           familyi={B\bibinitperiod},
+           given={Emmanuelle},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Puerto Rico}%
+      }
+      \strng{namehash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \strng{fullhash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \strng{bibnamehash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \strng{authorbibnamehash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \strng{authornamehash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \strng{authorfullhash}{e030e2b20e092b3fabbe90ad5fc15c0d}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{77e congrès de l’IFLA}}
+      \field{langid}{french}
+      \field{title}{{Convergence et interopérabilité : l'apport du web de données}}
+      \field{urlday}{23}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb http://conference.ifla.org/past/ifla77/149-bermes-fr.pdf
+      \endverb
+      \verb{url}
+      \verb http://conference.ifla.org/past/ifla77/149-bermes-fr.pdf
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{bermes2ConvergenceInteroperabilite2013}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e030e2b20e092b3fabbe90ad5fc15c0d}{%
+           family={Bermès},
+           familyi={B\bibinitperiod},
+           given={Emmanuelle},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73a935f38c7dd51639f66d24fd0d9179}{%
+           family={Isaac},
+           familyi={I\bibinitperiod},
+           given={Antoine},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3589829689e3be332872995f39629943}{%
+           family={Poupeau},
+           familyi={P\bibinitperiod},
+           given={Gautier},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Éditions du Cercle de la Librairie}%
+      }
+      \strng{namehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{fullhash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{bibnamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authorbibnamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authornamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authorfullhash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{9782765414179}
+      \field{issn}{0184-0886}
+      \field{journaltitle}{Bibliothèques}
+      \field{langid}{french}
+      \field{shorttitle}{{2. Convergence et interopérabilité}}
+      \field{title}{{2. Convergence et interopérabilité : vers le Web de données}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \field{pages}{29\bibrangedash 46}
+      \range{pages}{18}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/AGRECQNJ/le-web-semantique-en-bibliotheque--9782765414179-page-29.html
+      \endverb
+      \verb{urlraw}
+      \verb https://shs.cairn.info/le-web-semantique-en-bibliotheque--9782765414179-page-29
+      \endverb
+      \verb{url}
+      \verb https://shs.cairn.info/le-web-semantique-en-bibliotheque--9782765414179-page-29
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{bermesWebSemantiqueBibliotheque2013}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e030e2b20e092b3fabbe90ad5fc15c0d}{%
+           family={Bermès},
+           familyi={B\bibinitperiod},
+           given={Emmanuelle},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73a935f38c7dd51639f66d24fd0d9179}{%
+           family={Isaac},
+           familyi={I\bibinitperiod},
+           given={Antoine},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3589829689e3be332872995f39629943}{%
+           family={Poupeau},
+           familyi={P\bibinitperiod},
+           given={Gautier},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Éditions du Cercle de la Librairie}%
+      }
+      \strng{namehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{fullhash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{bibnamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authorbibnamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authornamehash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \strng{authorfullhash}{d4c2b24d50d36f4cb26e34efa567a5ce}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Bibliothèques}
+      \field{isbn}{978-2-7654-1417-9}
+      \field{langid}{french}
+      \field{title}{{Le Web sémantique en bibliothèque}}
+      \field{urlday}{23}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.3917/elec.berm.2013.01
+      \endverb
+      \verb{urlraw}
+      \verb https://shs-cairn-info.portail.psl.eu/le-web-semantique-en-bibliotheque--9782765414179
+      \endverb
+      \verb{url}
+      \verb https://shs-cairn-info.portail.psl.eu/le-web-semantique-en-bibliotheque--9782765414179
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{berners-leeSemanticWeb2001}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d469e0df304c98f67b55d087ea6187a1}{%
+           family={{Berners-Lee}},
+           familyi={B\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b03c1c11511fa3c1c6224a741f227be4}{%
+           family={Hendler},
+           familyi={H\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fb144ce9931b409b1bdccdff7d3a4ecd}{%
+           family={Lassila},
+           familyi={L\bibinitperiod},
+           given={Ora},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Scientific American, a division of Nature America, Inc.}%
+      }
+      \strng{namehash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \strng{fullhash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \strng{bibnamehash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \strng{authorbibnamehash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \strng{authornamehash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \strng{authorfullhash}{f4ea8e196bdf65a991bf6b05075d7d62}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{jstor}
+      \field{issn}{0036-8733}
+      \field{journaltitle}{Scientific American}
+      \field{number}{5}
+      \field{title}{The {{Semantic Web}}}
+      \field{urlday}{27}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{volume}{284}
+      \field{year}{2001}
+      \field{urldateera}{ce}
+      \field{pages}{34\bibrangedash 43}
+      \range{pages}{10}
+      \verb{eprint}
+      \verb 26059207
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/QB4EG45B/Berners-Lee et al. - 2001 - The Semantic Web.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/26059207
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/26059207
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{BienvenueSiteTransition}{misc}{}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Exposer les catalogues des bibliothèques dans le web de données, c'est l’objectif du programme Transition bibliographique lancé en 2015 par Abes et BnF.}
+      \field{journaltitle}{Transition bibliographique - Programme national}
+      \field{langid}{french}
+      \field{title}{{Bienvenue sur le site de la Transition bibliographique}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/XPW7GXGN/www.transition-bibliographique.fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.transition-bibliographique.fr/
+      \endverb
+      \verb{url}
+      \verb https://www.transition-bibliographique.fr/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{carlierQuellesRessourcesDocumentaires1998}{thesis}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=aedda4e49effa792c7868c384badabe2}{%
+           family={Carlier},
+           familyi={C\bibinitperiod},
+           given={Sylvie},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Ecole Nationale Supérieure des Sciences de l'Information et des Bibliothèques}%
+      }
+      \strng{namehash}{aedda4e49effa792c7868c384badabe2}
+      \strng{fullhash}{aedda4e49effa792c7868c384badabe2}
+      \strng{bibnamehash}{aedda4e49effa792c7868c384badabe2}
+      \strng{authorbibnamehash}{aedda4e49effa792c7868c384badabe2}
+      \strng{authornamehash}{aedda4e49effa792c7868c384badabe2}
+      \strng{authorfullhash}{aedda4e49effa792c7868c384badabe2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{Quelles ressources documentaires actuelles pour une base de données artistes ? L'exemple du musée d'Orsay.}}
+      \field{type}{{mémoire d'étude pour le diplôme de conservateur de bibliothèque}}
+      \field{year}{1998}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/TM2JNFHG/Carlier - 1998 - Quelles ressources documentaires actueles pour une base de données artistes L'exemple du musée d'O.pdf
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{carsNewProfessionalApplication2001}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=48ee4f26497eb7587301862fef4e05a9}{%
+           family={Cars},
+           familyi={C\bibinitperiod},
+           given={Laurence},
+           giveni={L\bibinitperiod},
+           givenun=0,
+           prefix={des},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=79f67b57293e30641ec02e369c51e756}{%
+           family={Coz},
+           familyi={C\bibinitperiod},
+           given={Françoise},
+           giveni={F\bibinitperiod},
+           givenun=0,
+           prefix={le},
+           prefixi={l\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=636713c4342e7b3a3d6ba6d7d564f3fe}{%
+           family={Julé},
+           familyi={J\bibinitperiod},
+           given={Sylvie},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=230d2ed2142ce306bd6c098f56c93a2e}{%
+           family={Bearman},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=f352a6e15a8135854acbf554094f8356}{%
+           family={Garzotto},
+           familyi={G\bibinitperiod},
+           given={Franca},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Archives \& Museum Informatics, Pittsburgh, PA, USA}%
+      }
+      \strng{namehash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{fullhash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{bibnamehash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{authorbibnamehash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{authornamehash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{authorfullhash}{b2d5227137c10856aa5c14e27fe757f5}
+      \strng{editorbibnamehash}{06be319004ea79a47ca825f2e770bf16}
+      \strng{editornamehash}{06be319004ea79a47ca825f2e770bf16}
+      \strng{editorfullhash}{06be319004ea79a47ca825f2e770bf16}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International {{Cultural Heritage Informatics Meeting}}: {{Proceedings}} from {{ICHIM}} 2001. {{Politechnico}} di {{Milano}}, {{Milan}}, {{Italy}}, {{September}} 3-7, 2001 - {{Volume}} 1: {{Full Papers}}}
+      \field{title}{A {{New Professional Application}} at the {{Musée}} d'{{Orsay}} ({{Paris}})}
+      \field{year}{2001}
+      \field{pages}{573\bibrangedash 580}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://www.archimuse.com/publishing/ichim01_vol1/cars.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.archimuse.com/publishing/ichim01_vol1/cars.pdf
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{challonReferentielsInstitutionsPatrimoniales2020}{thesis}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=76336eab53cf72ada36df4618361dca4}{%
+           family={Challon},
+           familyi={C\bibinitperiod},
+           given={Maxime},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {École nationale des chartes}%
+      }
+      \strng{namehash}{76336eab53cf72ada36df4618361dca4}
+      \strng{fullhash}{76336eab53cf72ada36df4618361dca4}
+      \strng{bibnamehash}{76336eab53cf72ada36df4618361dca4}
+      \strng{authorbibnamehash}{76336eab53cf72ada36df4618361dca4}
+      \strng{authornamehash}{76336eab53cf72ada36df4618361dca4}
+      \strng{authorfullhash}{76336eab53cf72ada36df4618361dca4}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Les référentiels en institutions patrimoniales : évolution des pratiques et repositionnement. {{L}}’exemple des référentiels de l’{{Institut National}} de l’{{Audiovisuel}}}
+      \field{type}{mémoire de master « {{Technologies}} numériques appliquées à l’histoire »}
+      \field{year}{2020}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/7VHRUPEN/Challon - 2020 - Les référentiels en institutions patrimoniales évolution des pratiques et repositionnement. L’exem.pdf
+      \endverb
+      \keyw{Données,Données d'autorité,Données ouvertes,Gouvernance des données,Référentiels}
+    \endentry
+    \entry{congressLibraryCongressNames}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f19d10cd37ce8d2ef86be91ab02a6666}{%
+           family={Congress},
+           familyi={C\bibinitperiod},
+           given={The\bibnamedelima Library},
+           giveni={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0,
+           prefix={of},
+           prefixi={o\bibinitperiod},
+           prefixun=0}}%
+      }
+      \strng{namehash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \strng{fullhash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \strng{bibnamehash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \strng{authorbibnamehash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \strng{authornamehash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \strng{authorfullhash}{f19d10cd37ce8d2ef86be91ab02a6666}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The Library of Congress Name Authority File (NAF) file provides authoritative data for names of persons, organizations, events, places, and titles. Its purpose is the identification of these entities and, through the use of such controlled vocabulary, to provide uniform access to bibliographic resources. Names descriptions also provide access to a controlled form of name through references from unused forms, e.g. a search under: Snodgrass, Quintus Curtius, 1835-1910 will lead users to the authoritative name for Mark Twain, which is, "Twain, Mark, 1835-1910." Names may also be used as subjects in bibliographic descriptions, so they may be combined with controlled values from subject heading schemes, such as LCSH. Library of Congress Names includes over 8 million descriptions created over many decades and according to different cataloging policies. LC Names is officially called the NACO Authority File and is a cooperative effort in which participants follow a common set of standards and guidelines.}
+      \field{langid}{english}
+      \field{shorttitle}{Library of {{Congress Names}} - {{LC Linked Data Service}}}
+      \field{title}{Library of {{Congress Names}} - {{LC Linked Data Service}}: {{Authorities}} and {{Vocabularies}} | {{Library}} of {{Congress}}, from {{LC Linked Data Service}}: {{Authorities}} and {{Vocabularies}} ({{Library}} of {{Congress}})}
+      \field{type}{webpage}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/7RXG28PV/names.html
+      \endverb
+      \verb{urlraw}
+      \verb https://id.loc.gov/authorities/names.html
+      \endverb
+      \verb{url}
+      \verb https://id.loc.gov/authorities/names.html
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{DecretNdeg200313002003}{misc}{}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{title}{Décret n° 2003-1300 du 26 décembre 2003 portant création de l'{{Etablissement}} public du musée d'{{Orsay}}}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2003}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000611798
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000611798
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{DecretNdeg20105582010}{misc}{}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{title}{Décret n° 2010-558 du 27 mai 2010 relatif à l'{{Etablissement}} public du musée d'{{Orsay}} et du musée de l'{{Orangerie}}}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022272160
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022272160
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{DecretNdeg75696301975}{misc}{}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeltitlesource}{shorttitle}
+      \field{month}{7}
+      \field{shorttitle}{Décret n°75-696 du 30 juillet 1975}
+      \field{title}{Décret n°75-696 du 30 juillet 1975 {{FIXANT LES CONDITIONS D}}'{{APPLICATION AUX OEUVRES AUDIOVISUELLES ET MULTI-MEDIA DE LA LOI DU}} 21-06-1943}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{1975}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000875760?init=true&page=1&query=75-696&searchField=ALL&tab_selection=all
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000875760?init=true&page=1&query=75-696&searchField=ALL&tab_selection=all
+      \endverb
+    \endentry
+    \entry{DefinitionsConceptsScience}{misc}{}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeltitlesource}{title}
+      \field{title}{Définitions et concepts – {{Science Ouverte Université Grenoble Alpes}}}
+      \field{urlday}{4}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/XZEE4IIL/definitions-concepts.html
+      \endverb
+      \verb{urlraw}
+      \verb https://scienceouverte.univ-grenoble-alpes.fr/donnees/stocker/definitions-concepts/
+      \endverb
+      \verb{url}
+      \verb https://scienceouverte.univ-grenoble-alpes.fr/donnees/stocker/definitions-concepts/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{delpeuchRunningReconciliationService2020}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=aebd046ca2d354b09454d004a4af0412}{%
+           family={Delpeuch},
+           familyi={D\bibinitperiod},
+           given={Antonin},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {CEUR-WS.org}%
+      }
+      \strng{namehash}{aebd046ca2d354b09454d004a4af0412}
+      \strng{fullhash}{aebd046ca2d354b09454d004a4af0412}
+      \strng{bibnamehash}{aebd046ca2d354b09454d004a4af0412}
+      \strng{authorbibnamehash}{aebd046ca2d354b09454d004a4af0412}
+      \strng{authornamehash}{aebd046ca2d354b09454d004a4af0412}
+      \strng{authorfullhash}{aebd046ca2d354b09454d004a4af0412}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 1st {{Wikidata Workshop}} ({{Wikidata}} 2020)}
+      \field{title}{Running a {{Reconciliation Service}} for {{Wikidata}}}
+      \field{volume}{2773}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://ceur-ws.org/Vol-2773/paper-17.pdf
+      \endverb
+      \verb{url}
+      \verb https://ceur-ws.org/Vol-2773/paper-17.pdf
+      \endverb
+    \endentry
+    \entry{deshayesAlignementEntitesArtistes2021}{misc}{}
+      \name{author}{1}{}{%
+        {{un=2,uniquepart=given,hash=30d1b6edeafffacb81ee8aa68b6c19d8}{%
+           family={Deshayes},
+           familyi={D\bibinitperiod},
+           given={Benoit},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \strng{fullhash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \strng{bibnamehash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \strng{authorbibnamehash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \strng{authornamehash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \strng{authorfullhash}{30d1b6edeafffacb81ee8aa68b6c19d8}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{month}{6}
+      \field{title}{{Alignement des entités artistes pour le site des Collections du musée du Louvre / Janus}}
+      \field{urlday}{29}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/KTB3HS9B/Webinaire wiki, data et GLAM 2021_Programme_Résumé.html
+      \endverb
+      \verb{urlraw}
+      \verb https://meta.wikimedia.org/wiki/Webinaire_wiki,_data_et_GLAM_2021/Programme/R%C3%A9sum%C3%A9s_des_interventions
+      \endverb
+      \verb{url}
+      \verb https://meta.wikimedia.org/wiki/Webinaire_wiki,_data_et_GLAM_2021/Programme/R%C3%A9sum%C3%A9s_des_interventions
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{DublinCore}{misc}{}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeltitlesource}{title}
+      \field{abstract}{BnF - Site institutionnel}
+      \field{journaltitle}{BnF - Site institutionnel}
+      \field{langid}{french}
+      \field{title}{{Dublin Core}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/ANUSXL8N/dublin-core.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.bnf.fr/fr/dublin-core
+      \endverb
+      \verb{url}
+      \verb https://www.bnf.fr/fr/dublin-core
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{EchangerDonneesCulturelles2014}{misc}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Le ministère de la Culture adopte le standard LIDO et sa déclinaison LIDO-MC pour faciliter l’échange de données culturelles en ligne, en harmonisant les flux provenant des institutions culturelles et agrégateurs. Cela répond aux enjeux de visibilité et de valorisation des contenus culturel}
+      \field{langid}{french}
+      \field{month}{6}
+      \field{shorttitle}{{Echanger les données culturelles}}
+      \field{title}{{Echanger les données culturelles : profil d’application LIDO-MC | Ministère de la Culture}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2014}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/IBB33J7N/echanger-les-donnees-culturelles-profil-d-application-lido-mc.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.culture.gouv.fr/fr/thematiques/innovation-numerique/faciliter-l-acces-aux-donnees-et-aux-contenus-culturels/partager-et-valoriser-les-donnees-et-les-contenus-culturels/echanger-les-donnees-culturelles-profil-d-application-lido-mc
+      \endverb
+      \verb{url}
+      \verb https://www.culture.gouv.fr/fr/thematiques/innovation-numerique/faciliter-l-acces-aux-donnees-et-aux-contenus-culturels/partager-et-valoriser-les-donnees-et-les-contenus-culturels/echanger-les-donnees-culturelles-profil-d-application-lido-mc
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{etablissementpublicdesmuseesdorsayetdelorangerieRapportDactivite20182018}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=aaa638f94e75e68ef61dd42e8fd4da1f}{%
+           family={{Établissement public des musées d’Orsay et de l’Orangerie}},
+           familyi={É\bibinitperiod}}}%
+      }
+      \strng{namehash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \strng{fullhash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \strng{bibnamehash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \strng{authorbibnamehash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \strng{authornamehash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \strng{authorfullhash}{aaa638f94e75e68ef61dd42e8fd4da1f}
+      \field{sortinit}{É}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{Rapport d’activité 2018}}
+      \field{year}{2018}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/F2BWLYIK/Établissement public des musées d’Orsay et de l’Orangerie - 2018 - Rapport d’activité 2018.pdf
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{Europeana}{article}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Europeana est une plateforme numérique européenne lancée en novembre 2008 par la Commission européenne. Elle donne accès à des ressources (livres, matériel audiovisuel, photographies, documents d'archives, etc.) numériques des institutions culturelles de l'Union européenne. En 2020, cette bibliothèque numérique compte plus de 58 millions d'objets numériques. Europeana n'archive pas les œuvres, mais sert uniquement d'interface de recherche. Les œuvres sont disponibles à travers des liens vers la bibliothèque numérique de l'institution ayant assuré sa numérisation et sa mise en ligne, par exemple Gallica. Plus de 3 500 institutions participent à Europeana, comme la British Library à Londres, le Rijksmuseum à Amsterdam ou le Louvre à Paris. Pour cela, les États membres s'engagent à numériser leurs contenus, les rendre accessibles sur le World Wide Web et à assurer leur conservation sous forme numérique pour les générations futures. Le projet fait appel, outre aux bibliothèques nationales, aux services d'archivage et aux musées.}
+      \field{annotation}{Page Version ID: 220071047}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Europeana}}
+      \field{urlday}{30}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/YCJVFH9D/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Europeana&oldid=220071047
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Europeana&oldid=220071047
+      \endverb
+    \endentry
+    \entry{EuropeanaDataModel2013}{misc}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{3}
+      \field{title}{Europeana {{Data Model Primer}}}
+      \field{year}{2013}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/7HS69UPP/Europeana Data Model Primer.pdf
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{EvaluerNiveauQualite2024}{misc}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{month}{9}
+      \field{title}{{Evaluer le niveau de qualité d'un jeu de données | Guides de data.gouv.fr}}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/K7FEE7IS/evaluer-le-niveau-de-qualite-dun-jeu-de-donnees.html
+      \endverb
+      \verb{urlraw}
+      \verb https://guides.data.gouv.fr/guides-open-data/guide-qualite/evaluer-le-niveau-de-qualite-dun-jeu-de-donnees
+      \endverb
+      \verb{url}
+      \verb https://guides.data.gouv.fr/guides-open-data/guide-qualite/evaluer-le-niveau-de-qualite-dun-jeu-de-donnees
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{FauxPositif}{article}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Un faux positif est le résultat d'une prise de décision dans un choix à deux possibilités (positif et négatif), déclaré positif, là où il est en réalité négatif. Le résultat peut être issu d'un test d'hypothèse, d'un algorithme de classification automatique, ou tout simplement d'un choix arbitraire. Dans la pratique, dans les cas où le résultat est utilisé pour avertir (alarme, détection de virus, etc), un faux positif est une fausse alarme. Cependant, dans les domaines où le résultat espéré est positif, il convient de distinguer le faux positif et la fausse alarme. La fausse alarme étant alors le cas faux négatif. Quand ce que l'on recherche est rare, et que le test utilisé n'est pas parfaitement spécifique, il est généralement beaucoup plus probable qu'un cas déclaré positif soit en réalité un faux positif. La notion de faux positif est utilisée dans de nombreux domaines : en biologie et en médecine ; en informatique, en particulier - en informatique documentaire / documentation automatique, sous le nom de bruit (ensemble des réponses non pertinentes) et - en algorithmique quand l'exécution et le résultat sont randomisés ; - en sécurité informatique, pour les logiciels anti-virus, les filtres anti-spam (un message ou programme valable injustement considéré comme nuisible par le filtre) ; - dans la vérification et la validation logicielles comme en vérification formelle, ou vérification fonctionnelle des systèmes électronique ou en test logiciel en vidéo surveillance, pour la détection d'événements ; dans les radars, pour la détection de cibles ; dans les domaines du diagnostic, notamment médical plus généralement dans tout domaine demandant de prendre une décision binaire, fondée sur des données imprécises.}
+      \field{annotation}{Page Version ID: 220030120}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Faux positif}}
+      \field{urlday}{23}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/ZYSHQZIK/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Faux_positif&oldid=220030120
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Faux_positif&oldid=220030120
+      \endverb
+    \endentry
+    \entry{FormatMARC}{article}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le format MARC (acronyme de MAchine-Readable Cataloging) est un format d’échange de données bibliographiques informatisées des catalogues de bibliothèques, finalisé en 1968. Il a été créé pour répondre au besoin, avec l’arrivée de l’informatique dans les années 1960, de traduire les règles de catalogage sur papier (l’ISBD) en langage machine. Il propose ainsi des grilles de saisie sous forme codée, qui attribuent des étiquettes à toutes les parties composant une notice de catalogage. Le but recherché est également de constituer un format d’échange, afin que les bibliothèques puissent échanger des notices, quel que soit le logiciel de gestion utilisé. De ce format initial est ensuite née une multitude de déclinaisons, nationales et internationales, qui forment désormais la famille des formats MARC.}
+      \field{annotation}{Page Version ID: 223562358}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Format MARC}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/XJ38QKY2/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Format_MARC&oldid=223562358
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Format_MARC&oldid=223562358
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{Framework}{article}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{abstract}{En programmation informatique, un framework (appelé aussi infrastructure logicielle, infrastructure de développement, environnement de développement, socle d'applications, cadre d'applications ou cadriciel) est un ensemble cohérent de composants logiciels structurels qui sert à créer les fondations ainsi que les grandes lignes de tout ou partie d'un logiciel, c'est-à-dire une architecture. Un framework se distingue d'une simple bibliothèque logicielle principalement, d'une part par son caractère générique, faiblement spécialisé, contrairement à certaines bibliothèques ; un framework peut à ce titre être constitué de plusieurs bibliothèques, chacune spécialisée dans un domaine. Un framework peut néanmoins être spécialisé dans un langage particulier, une plateforme spécifique, un domaine particulier : communication de données, data mapping, etc. D'autre part, il impose un cadre de travail, en raison de sa construction même, guidant l'architecture logicielle voire conduisant le développeur à respecter certains patrons de conception ; les bibliothèques le constituant sont alors organisées selon le même paradigme. Les frameworks sont donc conçus et utilisés pour modeler l'architecture des logiciels applicatifs, des applications web, des middlewares et des composants logiciels. Les frameworks sont acquis par les informaticiens, puis incorporés dans des logiciels applicatifs mis sur le marché, ils sont par conséquent rarement achetés et installés séparément par un utilisateur final.}
+      \field{annotation}{Page Version ID: 223845162}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Framework}}
+      \field{urlday}{23}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/JVC7GFIT/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Framework&oldid=223845162#cite_note-FranceTerme-3
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Framework&oldid=223845162#cite_note-FranceTerme-3
+      \endverb
+    \endentry
+    \entry{FreebaseWeb}{article}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Freebase est un projet collaboratif libre de rassemblement et de connexion des connaissances du web, sous forme sémantique déployé sur le Web entre 2007 et 2016. Il est diffusé sous licence Creative Commons avec attribution. Freebase structure fortement les documents. Son développement s’appuie sur des utilisateurs pour alimenter cette base de connaissance, établir les liens entre entités et catégoriser les informations. Dès son origine, Freebase établit des liens vers Wikipedia. Freebase est développé par la société Metaweb à partir de 2005. Google annonce racheter la société Metaweb le 16 juillet 2010. Le 16 décembre 2014, alors qu'il a lancé le projet Knowledge Graph en 2012, Google annonce la fermeture de Freebase pour le 30 juin 2015 et le transfert de son contenu à Wikidata. À l’heure de sa fermeture, Freebase contenait 1,9 milliard d’éléments.}
+      \field{annotation}{Page Version ID: 213070377}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Freebase (web)}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/C9WNMB4H/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Freebase_(web)&oldid=213070377
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Freebase_(web)&oldid=213070377
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{GLAMMetadataStandards}{misc}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{GLAM/Metadata standards and Wikimedia — Meta}}
+      \field{urlday}{14}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/YAAZ9QVD/Metadata_standards_and_Wikimedia.html
+      \endverb
+      \verb{urlraw}
+      \verb https://meta.wikimedia.org/wiki/GLAM/Metadata_standards_and_Wikimedia
+      \endverb
+      \verb{url}
+      \verb https://meta.wikimedia.org/wiki/GLAM/Metadata_standards_and_Wikimedia
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{goetaGrandesEtapesDefinition2024}{incollection}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a915d74ea64db3f4e4cfd6dfcd8a24cd}{%
+           family={Goëta},
+           familyi={G\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {C\&F Éditions}%
+      }
+      \strng{namehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{fullhash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{bibnamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authorbibnamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authornamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authorfullhash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \field{extraname}{1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Les données de la démocratie. Open data, pouvoirs et contre-pouvoirs}}
+      \field{isbn}{978-2-37662-071-6}
+      \field{langid}{french}
+      \field{series}{{Société numérique}}
+      \field{title}{{Les grandes étapes de la définition des principes de l’open data}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{59\bibrangedash 80}
+      \range{pages}{22}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/KAQX2CSY/les-donnees-de-la-democratie--9782376620716-page-59.html
+      \endverb
+      \verb{urlraw}
+      \verb https://shs.cairn.info/les-donnees-de-la-democratie--9782376620716-page-59
+      \endverb
+      \verb{url}
+      \verb https://shs.cairn.info/les-donnees-de-la-democratie--9782376620716-page-59
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{goetaRacinesMultiplesLopen2024}{incollection}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a915d74ea64db3f4e4cfd6dfcd8a24cd}{%
+           family={Goëta},
+           familyi={G\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {C\&F Éditions}%
+      }
+      \strng{namehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{fullhash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{bibnamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authorbibnamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authornamehash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \strng{authorfullhash}{a915d74ea64db3f4e4cfd6dfcd8a24cd}
+      \field{extraname}{2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Les données de la démocratie. Open data, pouvoirs et contre-pouvoirs}}
+      \field{isbn}{978-2-37662-071-6}
+      \field{langid}{french}
+      \field{series}{{Société numérique}}
+      \field{title}{{Les racines multiples de l’open data}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{28\bibrangedash 57}
+      \range{pages}{30}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/LYYEF3RK/les-donnees-de-la-democratie--9782376620716-page-28.html
+      \endverb
+      \verb{urlraw}
+      \verb https://shs.cairn.info/les-donnees-de-la-democratie--9782376620716-page-28
+      \endverb
+      \verb{url}
+      \verb https://shs.cairn.info/les-donnees-de-la-democratie--9782376620716-page-28
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{GoogleKnowledgeGraph}{article}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le Knowledge Graph de Google est une base de connaissance utilisée par Google pour compiler les résultats de son moteur de recherche avec des informations sémantiques issues par ailleurs de sources diverses. L'affichage du Knowledge Graph est ajouté au moteur de recherche de Google en 2012 aux États-Unis après avoir été annoncé le 16 mai 2012. Cet outil fournit une information structurée et détaillée centrée sur l'objet de la recherche, en plus de la liste d'hyperliens vers d'autres sites. L'objectif est de permettre aux utilisateurs de résoudre leur requête sans avoir besoin de naviguer vers d'autres sites pour accéder aux informations capitales. Selon Google, ces informations sont issues de différentes sources, telles que le World Factbook de la CIA (CIA World Factbook), Wikidata, ou encore Wikipédia. Cet outil rejoint les objectifs des « moteurs de réponse » comme Ask.com (ex-Ask Jeeves) et Wolfram Alpha. En 2012, son réseau sémantique contenait plus de 500 millions d'objets et plus de 18 milliards de faits et relations entre ces différents objets utilisés par le moteur de recherche afin de comprendre la signification des mots-clefs, saisis lors de toute recherche.}
+      \field{annotation}{Page Version ID: 224916174}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Google Knowledge Graph}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/79NASLJT/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Google_Knowledge_Graph&oldid=224916174
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Google_Knowledge_Graph&oldid=224916174
+      \endverb
+    \endentry
+    \entry{GouvernanceDonnees}{article}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{annotation}{Page Version ID: 222988453}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Gouvernance des données}}
+      \field{urlday}{10}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/B49R2KXF/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Gouvernance_des_donn%C3%A9es&oldid=222988453
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Gouvernance_des_donn%C3%A9es&oldid=222988453
+      \endverb
+    \endentry
+    \entry{GouvernanceDonneesa}{article}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{annotation}{Page Version ID: 222988453}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Gouvernance des données}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/DEPB9ZR6/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Gouvernance_des_donn%C3%A9es&oldid=222988453
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Gouvernance_des_donn%C3%A9es&oldid=222988453
+      \endverb
+    \endentry
+    \entry{HallucinationIntelligenceArtificielle}{article}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Dans le domaine de l'intelligence artificielle, une hallucination ou une confabulation est une réponse fausse ou trompeuse qui est présentée comme un fait certain ; par exemple, un chatbot qui génère un chiffre d'affaires pour une entreprise sans avoir de données à ce sujet. Ce phénomène est appelé « hallucination » par analogie avec le phénomène de l'hallucination en psychologie humaine. Une différence clé est que l'hallucination humaine est généralement associée à de fausses perceptions, alors qu'une hallucination d'IA est associée à des réponses ou des croyances injustifiées. Le terme hallucination en intelligence artificielle a pris de l'importance vers 2022 parallèlement au déploiement des modèles de langage basés sur l'apprentissage profond tels que ChatGPT. Dès 2023, les analystes considèrent les hallucinations comme un problème majeur de ces technologies, un dirigeant de Google identifiant la réduction des hallucinations comme une tâche « fondamentale » pour le concurrent de ChatGPT, Google Gemini. Ces systèmes d’IA étant « conçus pour être persuasifs, pas véridiques », les résultats peuvent sembler très réalistes mais inclure des affirmations qui ne sont pas vraies.}
+      \field{annotation}{Page Version ID: 226869105}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Hallucination (intelligence artificielle)}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/9HYAEL5V/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hallucination_(intelligence_artificielle)&oldid=226869105
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hallucination_(intelligence_artificielle)&oldid=226869105
+      \endverb
+    \endentry
+    \entry{HelpDatesWikidata}{misc}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Help:{{Dates}} - {{Wikidata}}}
+      \field{urlday}{14}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/SFW4CCGJ/HelpDates.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Help:Dates
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Help:Dates
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{HelpDeduplicationWikidata}{misc}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Help:{{Deduplication}} — {{Wikidata}}}
+      \field{urlday}{4}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/89E48U9Y/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/w/index.php?title=Help:Deduplication
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/w/index.php?title=Help:Deduplication
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{HomeCIDOCCRM}{misc}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Home | {{CIDOC CRM}}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/H8J3CIZA/cidoc-crm.org.html
+      \endverb
+      \verb{urlraw}
+      \verb https://cidoc-crm.org/
+      \endverb
+      \verb{url}
+      \verb https://cidoc-crm.org/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{HypertextMarkupLanguage}{article}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le HyperText Markup Language, généralement abrégé HTML ou, dans sa dernière version, HTML5, est le langage de balisage conçu pour écrire les pages web. Il s'agit d'un format ouvert très utilisé en informatique. Comme son nom l'indique, HTML permet d’écrire de l’hypertexte. Il permet aussi de structurer sémantiquement le texte, de créer des formulaires de saisie, d’inclure des ressources multimédias dont des images, des vidéos et des programmes informatiques. Il a été conçu pour créer des documents interopérables avec des équipements informatiques variés ; l’accessibilité du web est ainsi accrue en supportant des équipements destinés aux handicapés. HTML est souvent utilisé conjointement avec le langage de programmation JavaScript et des feuilles de style en cascade (CSS). Il est inspiré du Standard Generalized Markup Language (SGML).}
+      \field{annotation}{Page Version ID: 227281544}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Hypertext Markup Language}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/SLNLTL2W/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertext_Markup_Language&oldid=227281544
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertext_Markup_Language&oldid=227281544
+      \endverb
+    \endentry
+    \entry{HypertextTransferProtocol}{article}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{abstract}{L’Hypertext Transfer Protocol, généralement abrégé HTTP, littéralement « protocole de transfert hypertexte », est un protocole de communication client-serveur développé pour le World Wide Web. HTTPS (avec S pour secure, soit « sécurisé ») est la variante sécurisée par le chiffrement et l'authentification. HTTP est, avec HTML et les URL, une des trois inventions fondamentales de Tim Berners-Lee pour créer le World Wide Web. Les clients HTTP les plus connus sont les navigateurs Web. HTTP est aussi utilisé hors du Web pour mettre en œuvre les interfaces de programmation distribuée fondées sur SOAP et REST.}
+      \field{annotation}{Page Version ID: 227153874}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Hypertext Transfer Protocol}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertext_Transfer_Protocol&oldid=227153874
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertext_Transfer_Protocol&oldid=227153874
+      \endverb
+    \endentry
+    \entry{Hypertexte}{article}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Un hypertexte est un texte ou un ensemble de documents informatiques qui permet de passer d'un document à l'autre grâce à un système de renvois appelés hyperliens, ou liens hypertextes. Ceux-ci prennent la plupart du temps la forme d'un texte souligné en bleu, bien qu'ils puissent également être placés sur une photo, une image, un bouton, etc. Le terme, créé en 1965 par Ted Nelson, désigne, dans les premières années, un champ de recherche d'orientation littéraire fonctionnant sur un système fermé. Au début des années 1990, Tim Berners-Lee invente et diffuse les technologies nécessaires pour construire un système hypertexte réparti sur Internet : le World Wide Web.}
+      \field{annotation}{Page Version ID: 227596283}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Hypertexte}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/L7A5S52Q/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertexte&oldid=227596283
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Hypertexte&oldid=227596283
+      \endverb
+    \endentry
+    \entry{institutnationaldhistoiredelartinhaLundisNum11Fevrier2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8b6b98c6ecad693a6b7d6c7f12338185}{%
+           family={{Institut national d'histoire de l'art (INHA)}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \strng{fullhash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \strng{bibnamehash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \strng{authorbibnamehash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \strng{authornamehash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \strng{authorfullhash}{8b6b98c6ecad693a6b7d6c7f12338185}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Un modèle de données unique pour décrire toutes les collections de l’INA\,; pourquoi ? Comment ? 11 février 2019 ▬}
+      \field{month}{2}
+      \field{shorttitle}{\#{{LundisNum}} | 11 février 2019 - {{Gautier Poupeau}}}
+      \field{title}{\#{{LundisNum}} | 11 février 2019 - {{Gautier Poupeau}} : rassembler les métadonnées des collections de l'{{INA}}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=KYOzoRPks8Q
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=KYOzoRPks8Q
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{InterfaceProgrammationDapplication}{misc}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Une API (application programming interface ou «~interface de programmation d’application~») est une interface logicielle qui permet de «~connecter~» un logiciel ou un service à un autre logiciel ou service afin d’échanger des données et des fonctionnalités. Les API offrent de nombreuses possibilités, comme la portabilité des données, la mise en place de campagnes de courriels publicitaires, des programmes d’affiliation, l’intégration de fonctionnalités d’un site sur un autre ou l’open data. Elles peuvent être gratuites ou payantes.}
+      \field{langid}{french}
+      \field{title}{{Interface de programmation d’application (API)}}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/QS5PBEQG/interface-de-programmation-dapplication-api.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cnil.fr/fr/definition/interface-de-programmation-dapplication-api
+      \endverb
+      \verb{url}
+      \verb https://www.cnil.fr/fr/definition/interface-de-programmation-dapplication-api
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{InternationalStandardBibliographic}{article}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{abstract}{L’International Standard Bibliographic Description (ISBD) (en français : Description bibliographique internationale normalisée) désigne une norme internationale de description de catalogage définie par l'IFLA, Fédération internationale des associations de bibliothécaires et d'institutions. Les traductions officielles de cette norme en français sont assurées par la Bibliothèque nationale de France, anciennement avec la collaboration de la Bibliothèque nationale du Québec pour certaines éditions des normes dans cette famille avant la consolidation de 2007. L’ISBD est un regroupement de prérequis nécessaires pour la description et l’identification de ressources publiées qui sont susceptibles d’apparaitre au sein de collections bibliothèques. Ce standard est aussi utilisé pour adapter ces ressources pour ceux qui ont des troubles de visions et les publications seulement disponibles sous conditions spécifiques, comme pour vente sous demande. L’ISBD détermine les données qui doivent être enregistrées et l’ordre spécifique que doivent suivre les notices pour décrire une ressource cataloguée. Il utilise des éléments de ponctuation pour organiser les données et en permettre une connaissance plus efficace, peu importe la langue de la description. Le but de l’ISBD est de présenter les stipulations pour un standard de catalogage à l’internationale pour faciliter l’échange de ressources bibliographies mondiales au sein des agences bibliographiques nationales et les bibliothèques internationales pour la communauté de sciences de l'information.}
+      \field{annotation}{Page Version ID: 224122589}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{International Standard Bibliographic Description}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/32KIM637/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=International_Standard_Bibliographic_Description&oldid=224122589
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=International_Standard_Bibliographic_Description&oldid=224122589
+      \endverb
+    \endentry
+    \entry{InventaireGeneralPatrimoine}{article}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{abstract}{L’Inventaire général du patrimoine culturel, anciennement appelé Inventaire général des monuments et des richesses artistiques de la France (jusqu'en 2004) et désigné couramment comme Inventaire général ou même simplement inventaire, est un service national créé par décret du 4 mars 1964 sur l'initiative d'André Malraux et d'André Chastel. L'Inventaire général a pour mission de « recenser, étudier et faire connaître les éléments du patrimoine qui présentent un intérêt culturel, historique ou scientifique ». Piloté par la direction générale des Patrimoines et de l'Architecture au ministère de la Culture, il est depuis 2005 mis en œuvre par les régions à la suite de la décentralisation.}
+      \field{annotation}{Page Version ID: 227424402}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Inventaire général du patrimoine culturel}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/AYKWJB8H/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Inventaire_g%C3%A9n%C3%A9ral_du_patrimoine_culturel&oldid=227424402
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Inventaire_g%C3%A9n%C3%A9ral_du_patrimoine_culturel&oldid=227424402
+      \endverb
+    \endentry
+    \entry{juleChangerSystemeGestion2016}{incollection}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=636713c4342e7b3a3d6ba6d7d564f3fe}{%
+           family={Julé},
+           familyi={J\bibinitperiod},
+           given={Sylvie},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2f9f0bac7269f31f997053120316364b}{%
+           family={Modiri},
+           familyi={M\bibinitperiod},
+           given={Elsa\bibnamedelima Badie},
+           giveni={E\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {La Documentation française}%
+      }
+      \strng{namehash}{25e97759136500faefa3216fad5ffdd0}
+      \strng{fullhash}{25e97759136500faefa3216fad5ffdd0}
+      \strng{bibnamehash}{25e97759136500faefa3216fad5ffdd0}
+      \strng{authorbibnamehash}{25e97759136500faefa3216fad5ffdd0}
+      \strng{authornamehash}{25e97759136500faefa3216fad5ffdd0}
+      \strng{authorfullhash}{25e97759136500faefa3216fad5ffdd0}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{booktitle}{{Documenter les collections de musées}}
+      \field{langid}{french}
+      \field{shorttitle}{{Changer de système de gestion des collections au musée d’Orsay}}
+      \field{title}{{Changer de système de gestion des collections au musée d’Orsay : un vrai défi !}}
+      \field{urlday}{28}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \field{pages}{141\bibrangedash 144}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.3917/ldf.merle.2016.01.0141
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/SH8GU82I/Julé and Modiri - 2016 - Changer de système de gestion des collections au m.html
+      \endverb
+      \verb{urlraw}
+      \verb https://shs.cairn.info/documenter-les-collections-de-musees--9782110095480-page-141
+      \endverb
+      \verb{url}
+      \verb https://shs.cairn.info/documenter-les-collections-de-musees--9782110095480-page-141
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{lapotreUtilisationDatabnffrPour2015}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=00c63be2e7dfdc0a79303c46deca2f8b}{%
+           family={Lapôtre},
+           familyi={L\bibinitperiod},
+           given={Raphaëlle},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=5c3393151052f54a3eb94e1f17798cde}{%
+           family={Deshayes},
+           familyi={D\bibinitperiod},
+           given={Benoît},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+      }
+      \list{location}{1}{%
+        {Paris, FIAP Jean Monnet}%
+      }
+      \strng{namehash}{4ca06d4f0e90f1186c795dda06681eae}
+      \strng{fullhash}{4ca06d4f0e90f1186c795dda06681eae}
+      \strng{bibnamehash}{4ca06d4f0e90f1186c795dda06681eae}
+      \strng{authorbibnamehash}{4ca06d4f0e90f1186c795dda06681eae}
+      \strng{authornamehash}{4ca06d4f0e90f1186c795dda06681eae}
+      \strng{authorfullhash}{4ca06d4f0e90f1186c795dda06681eae}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{Utilisation de data.bnf.fr pour alimenter {{WikiData}} ({{SemWeb}}.{{Pro}})}
+      \field{year}{2015}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/VEXVQUMZ/38291.html
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{CentreRessourcesRecherche2025}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Fruit d'une réflexion menée depuis plusieurs années, le Centre de ressources et de recherche Daniel Marchesseau a pour ambition de mettre en lumière les ressources documentaires des musées d'Orsay et de l'Orangerie, d'accroître les connaissances sur les collections et explorer des pistes nouvelles pour saisir la société et les cultures auxquelles elles sont reliées. Le Centre a aussi pour but d'encourager et promouvoir la recherche sur les arts de la seconde moitié du XIXe siècle et du début du XXe siècle et de travailler en étroite coopération avec d'autres institutions de recherche en France et à l'international.}
+      \field{journaltitle}{EPMOO}
+      \field{langid}{french}
+      \field{month}{5}
+      \field{title}{{Le Centre de ressources et de recherche Daniel Marchesseau}}
+      \field{urlday}{16}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/FQIRVQQW/le-centre-de-ressources-et-de-recherche-daniel-marchesseau.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.epmo-musees.fr/fr/le-centre-de-ressources-et-de-recherche-daniel-marchesseau
+      \endverb
+      \verb{url}
+      \verb https://www.epmo-musees.fr/fr/le-centre-de-ressources-et-de-recherche-daniel-marchesseau
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{MuseeDOrsaySes}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{EPMOO}
+      \field{langid}{french}
+      \field{title}{{Le musée d'Orsay et ses collections}}
+      \field{urlday}{11}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/NUTBYLFT/le-musee-dorsay-et-ses-collections.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.epmo-musees.fr/fr/le-musee-dorsay-et-ses-collections
+      \endverb
+      \verb{url}
+      \verb https://www.epmo-musees.fr/fr/le-musee-dorsay-et-ses-collections
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{LicenceCC0}{article}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{abstract}{La licence CC0 (Creative Commons Zero) est une licence libre Creative Commons permettant au titulaire de droits d’auteur de renoncer au maximum à ceux-ci dans la limite des lois applicables, afin de placer son œuvre au plus près des caractéristiques du domaine public. La licence CC0 concerne tous ceux qui mettent à disposition du contenu. Elle autorise toute personne à réutiliser librement ses travaux, les améliorer, les modifier, quel que soit le but et sans aucune restriction de droit, sauf celles imposées par la loi. La licence CC0 a été lancée officiellement le 11 mars 2009 par l’organisation Creative Commons.}
+      \field{annotation}{Page Version ID: 222588689}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Licence CC0}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/BNZKUXM7/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Licence_CC0&oldid=222588689
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Licence_CC0&oldid=222588689
+      \endverb
+    \endentry
+    \entry{linkAutomaticTransliterationCan2018}{misc}{}
+      \name{author}{11}{}{%
+        {{un=0,uniquepart=base,hash=ba1d9516a8a3dd5c874d36b217cde965}{%
+           family={{link}},
+           familyi={l\bibinitperiod},
+           given={Copy},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce8ae9da5b7cd6c3df2929543a9af92d}{%
+           family={Email},
+           familyi={E\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=02129bb861061d1a052c592e2dc6b383}{%
+           family={X},
+           familyi={X\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=e884c507c5198a4578a84498f7a323e2}{%
+           family={LinkedIn},
+           familyi={L\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=d85544fce402c7a2a96a48078edaf203}{%
+           family={Facebook},
+           familyi={F\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=4803e6b9e63dabf04de980788d6a13c4}{%
+           family={Line},
+           familyi={L\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=b632c55a33530d1433e29ffc09ba1151}{%
+           family={Reddit},
+           familyi={R\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=5635afd662403a7346cc45e67e91c932}{%
+           family={QZone},
+           familyi={Q\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=45960760402c15583659e732e791fe9f}{%
+           family={Weibo},
+           familyi={W\bibinitperiod},
+           given={Sina},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5b152ed6b4609e94678665e9a972cbc}{%
+           family={WeChat},
+           familyi={W\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=8b777ebcc5034ce0fe96dd154bcb370e}{%
+           family={WhatsApp},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{a5c4a42f8d83dacf95f5d40959cc3045}
+      \strng{fullhash}{0db8c814b9c7f57de0a0e416aa121bdd}
+      \strng{bibnamehash}{a5c4a42f8d83dacf95f5d40959cc3045}
+      \strng{authorbibnamehash}{a5c4a42f8d83dacf95f5d40959cc3045}
+      \strng{authornamehash}{a5c4a42f8d83dacf95f5d40959cc3045}
+      \strng{authorfullhash}{0db8c814b9c7f57de0a0e416aa121bdd}
+      \field{sortinit}{l}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{New machine-learned multilingual named-entity transliteration system.}
+      \field{journaltitle}{Amazon Science}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{title}{Automatic transliteration can help {{Alexa}} find data across language barriers}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/E95US4E8/automatic-transliteration-can-help-alexa-find-data-across-language-barriers.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.amazon.science/blog/automatic-transliteration-can-help-alexa-find-data-across-language-barriers
+      \endverb
+      \verb{url}
+      \verb https://www.amazon.science/blog/automatic-transliteration-can-help-alexa-find-data-across-language-barriers
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{LinkedDataDesign}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{title}{Linked {{Data}} - {{Design Issues}}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/T32N4Z5S/LinkedData.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.w3.org/DesignIssues/LinkedData.html
+      \endverb
+      \verb{url}
+      \verb https://www.w3.org/DesignIssues/LinkedData.html
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{LOINdeg200252002}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{month}{1}
+      \field{title}{{{LOI}} n° 2002-5 du 4 janvier 2002 relative aux musées de {{France}}}
+      \field{urlday}{21}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{year}{2002}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000769536/
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000769536/
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{LoiNdeg787531978}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{month}{7}
+      \field{title}{Loi n° 78-753 du 17 juillet 1978 portant diverses mesures d'amélioration des relations entre l'administration et le public et diverses dispositions d'ordre administratif, social et fiscal}
+      \field{urlday}{19}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{1978}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000339241
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000339241
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{LOINdeg925461992}{misc}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{month}{6}
+      \field{title}{{{LOI}} n° 92-546 du 20 juin 1992 relative au dépôt légal}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{1992}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000723108
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000723108
+      \endverb
+    \endentry
+    \entry{mesguichBibliothequesFaceAu2023}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=586d0ec2db0518dbd24205532515b9cb}{%
+           family={Mesguich},
+           familyi={M\bibinitperiod},
+           given={Véronique},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Villeurbanne}%
+      }
+      \list{publisher}{1}{%
+        {Presses de l'Enssib}%
+      }
+      \strng{namehash}{586d0ec2db0518dbd24205532515b9cb}
+      \strng{fullhash}{586d0ec2db0518dbd24205532515b9cb}
+      \strng{bibnamehash}{586d0ec2db0518dbd24205532515b9cb}
+      \strng{authorbibnamehash}{586d0ec2db0518dbd24205532515b9cb}
+      \strng{authornamehash}{586d0ec2db0518dbd24205532515b9cb}
+      \strng{authorfullhash}{586d0ec2db0518dbd24205532515b9cb}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Penser données » ? Pourquoi et comment ? Tel est le défi, le nouveau paradigme, qui s'impose depuis trois décennies aux professionnels de l'information et des bibliothèques, et au-delà à l’ensemble de la société numérique et du marché du travail. Étayé par un propos clair, structuré et pédagogique, cet ouvrage de référence, très attendu par la profession, nous livre une vision panoramique synthétique aussi complète qu’accessible des enjeux de la donnée dans les organisations : bibliothèques dans la cité ou dans l’université. Préfacé par Emmanuelle Bermès, écrit par Véronique Mesguich, experte des enjeux de l’information et des stratégies numériques, ce vade-mecum permettra aux filières de l’information et du numérique, aux étudiants en préparation de concours comme aux tutelles de l’enseignement supérieur et de la recherche et des collectivités territoriales qui portent les politiques de gestion de la donnée, d’acquérir les indispensables codes, les compétences de base et les méthodes d’appropriation pour appréhender pas à pas et avec confiance le vaste monde des données. Avec l’objectif d’aborder l’ensemble des enjeux professionnels, de la transition bibliographique, du web sémantique, des données d’usage, de l’open data et l’open science, des données et métadonnées de la recherche, l’ambition de l’ouvrage est avant tout d’éclairer chaque face du monde des données, des technologies mobilisées aux politiques publiques, des législations en vigueur aux acteurs en présence et aux organisations pilotes, pour se conclure sur une cartographie des métiers et des compétences, sans jamais se départir d’un esprit critique sur les biais, les limites et les risques éthiques de la gouvernance par les données.}
+      \field{langid}{fre}
+      \field{series}{{Papiers}}
+      \field{title}{{Les bibliothèques face au monde des données}}
+      \field{year}{2023}
+      \keyw{Données,Données ouvertes,Gouvernance des données,Référentiels}
+    \endentry
+    \entry{MicrosoftSQLServer}{article}{}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Microsoft SQL Server est un système de gestion de base de données (SGBD) en langage SQL incorporant entre autres un SGBDR (SGBD relationnel ») développé et commercialisé par la société Microsoft. Il fonctionne sous les OS Windows et Linux (depuis mars 2016), mais il est possible de le lancer sur macOS via Docker, car il en existe une version en téléchargement sur le site de Microsoft.}
+      \field{annotation}{Page Version ID: 228343551}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Microsoft SQL Server}}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/74WQWKRN/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Microsoft_SQL_Server&oldid=228343551
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Microsoft_SQL_Server&oldid=228343551
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{ministeredelacultureOuvertureDonneesPubliques2019}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3f01ed98bbd81682b0ac4533193374bf}{%
+           family={{Ministère de la Culture}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3f01ed98bbd81682b0ac4533193374bf}
+      \strng{fullhash}{3f01ed98bbd81682b0ac4533193374bf}
+      \strng{bibnamehash}{3f01ed98bbd81682b0ac4533193374bf}
+      \strng{authorbibnamehash}{3f01ed98bbd81682b0ac4533193374bf}
+      \strng{authornamehash}{3f01ed98bbd81682b0ac4533193374bf}
+      \strng{authorfullhash}{3f01ed98bbd81682b0ac4533193374bf}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{Ouverture des données publiques culturelles : guide pratique}}
+      \field{year}{2019}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/TFV73QQN/Ministère de la Culture - 2019 - Ouverture des données publiques culturelles guide pratique.pdf
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{Mixnmatch}{misc}{}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labeltitlesource}{title}
+      \field{title}{Mix'n'match}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/V5J5DM9Z/mix-n-match.toolforge.org.html
+      \endverb
+      \verb{urlraw}
+      \verb https://mix-n-match.toolforge.org/#/catalog/118
+      \endverb
+      \verb{url}
+      \verb https://mix-n-match.toolforge.org/#/catalog/118
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{ModeleLangage}{misc}{}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Modèle statistique de la distribution d’unité linguistiques (par exemple~: lettres, phonèmes, mots) dans une langue naturelle. Un modèle de langage peut par exemple prédire le mot suivant dans une séquence de mots. On parle de modèles de langage de grande taille ou «~Large Language Models »~(LLM) en anglais pour les modèles possédant un grand nombre de paramètres (généralement de l'ordre du milliard de poids ou plus) comme GPT-3, BLOOM, Megatron NLG, Llama ou encore PaLM.}
+      \field{langid}{french}
+      \field{title}{{Modèle de langage}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/MB27AIX3/modele-de-langage.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cnil.fr/fr/definition/modele-de-langage
+      \endverb
+      \verb{url}
+      \verb https://www.cnil.fr/fr/definition/modele-de-langage
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{neubertWikidataLinkingHub2017}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6a271df8d91e5e7dc81e8ebd547b27c2}{%
+           family={Neubert},
+           familyi={N\bibinitperiod},
+           given={Joachim},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Thessalonique, Grèce}%
+      }
+      \list{publisher}{1}{%
+        {CEUR-WS.org}%
+      }
+      \strng{namehash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \strng{fullhash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \strng{bibnamehash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \strng{authorbibnamehash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \strng{authornamehash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \strng{authorfullhash}{6a271df8d91e5e7dc81e8ebd547b27c2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikidata has been created in order to support all of the roughly 300 Wikipedia projects. Besides interlinking all Wikipedia pages about a specific item – e.g., a person - in different languages, it also connects to more than 1500 different sources of authority information.}
+      \field{booktitle}{Proceedings of the 17th {{European Networked Knowledge Organization Systems Workshop}} co-located with the 21st {{International Conference}} on {{Theory}} and {{Practice}} of {{Digital Libraries}} 2017 ({{TPDL}} 2017)}
+      \field{langid}{english}
+      \field{title}{Wikidata as a linking hub for knowledge organization systems?}
+      \field{volume}{1937}
+      \field{year}{2017}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/A3RN3Y6H/Neubert - Wikidata as a linking hub for knowledge organization systems.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://ceur-ws.org/Vol-1937/paper2.pdf
+      \endverb
+      \verb{url}
+      \verb https://ceur-ws.org/Vol-1937/paper2.pdf
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{NormeGeneraleInternationale}{article}{}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labeltitlesource}{title}
+      \field{abstract}{La Norme générale et internationale de description archivistique (ou, en anglais, International Standard Archival Description - General, communément désignée sous le sigle ISAD(G)) est un ensemble de règles publiées par le Conseil international des archives pour décrire des archives sur plusieurs niveaux afin de rédiger des instruments de recherche.}
+      \field{annotation}{Page Version ID: 224203090}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Norme générale et internationale de description archivistique}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/YCUS9EE8/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Norme_g%C3%A9n%C3%A9rale_et_internationale_de_description_archivistique&oldid=224203090
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Norme_g%C3%A9n%C3%A9rale_et_internationale_de_description_archivistique&oldid=224203090
+      \endverb
+    \endentry
+    \entry{odellWikidataGenderEquity2022}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6d084a317d11e97e738b955e669fd7aa}{%
+           family={Odell},
+           familyi={O\bibinitperiod},
+           given={Jere},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=23df986e6a4df9060ad05eba3e617219}{%
+           family={{Lemus-Rojas}},
+           familyi={L\bibinitperiod},
+           given={Mairelys},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96e1272aae4a6c1c87ef70cd2011f2be}{%
+           family={Brys},
+           familyi={B\bibinitperiod},
+           given={Lucille},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IUPUI University Library}%
+      }
+      \strng{namehash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \strng{fullhash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \strng{bibnamehash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \strng{authorbibnamehash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \strng{authornamehash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \strng{authorfullhash}{31103e35fea959d8ab6e3e8e0571ba82}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Discover and use a linked open data platform in scholarly communication librarianship.}
+      \field{journaltitle}{Wikidata for Scholarly Communication Librarianship}
+      \field{langid}{english}
+      \field{month}{7}
+      \field{title}{Wikidata and {{Gender Equity}} in {{Publishing}}}
+      \field{urlday}{9}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.7912/8spa-6s68
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/SL3MGY65/genderequity.html
+      \endverb
+      \verb{urlraw}
+      \verb https://iu.pressbooks.pub/wikidatascholcomm/chapter/genderequity/
+      \endverb
+      \verb{url}
+      \verb https://iu.pressbooks.pub/wikidatascholcomm/chapter/genderequity/
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{openknowledgefoundationManuelLOpenData}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eb5f5dfbc7c1694d793eb6a934fd1e8f}{%
+           family={{Open Knowledge Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \strng{fullhash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \strng{bibnamehash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \strng{authorbibnamehash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \strng{authornamehash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \strng{authorfullhash}{eb5f5dfbc7c1694d793eb6a934fd1e8f}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Manuel de l'{{Open Data}}}
+      \field{urlday}{19}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/AJUZ8FE2/fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://opendatahandbook.org/guide/fr/
+      \endverb
+      \verb{url}
+      \verb https://opendatahandbook.org/guide/fr/
+      \endverb
+      \keyw{Données,Données ouvertes}
+    \endentry
+    \entry{OpenRefine}{article}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{abstract}{OpenRefine est un logiciel libre de nettoyage et de mise en forme de données. Il est similaire dans son apparence à un tableur mais fonctionne en fait comme une base de données.}
+      \field{annotation}{Page Version ID: 210052560}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{OpenRefine}}
+      \field{urlday}{14}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/Z2BJTFD2/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=OpenRefine&oldid=210052560
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=OpenRefine&oldid=210052560
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{OpenRefineReconciliationServices2024}{misc}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikibase reconciliation interface for OpenRefine.}
+      \field{journaltitle}{GitLab}
+      \field{langid}{french}
+      \field{month}{10}
+      \field{title}{{OpenRefine Reconciliation Services / OpenRefine Wikibase · GitLab}}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/R4V83DE7/openrefine-wikibase.html
+      \endverb
+      \verb{urlraw}
+      \verb https://gitlab.com/nfdi4culture/openrefine-reconciliation-services/openrefine-wikibase
+      \endverb
+      \verb{url}
+      \verb https://gitlab.com/nfdi4culture/openrefine-reconciliation-services/openrefine-wikibase
+      \endverb
+      \keyw{Alignement,OpenRefine}
+    \endentry
+    \entry{OpenRefineUserManual2022}{misc}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This manual is designed to comprehensively walk through every aspect of setting up and using OpenRefine, including every interface function and feature.}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{title}{{{OpenRefine}} user manual | {{OpenRefine}}}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/WFE3T9A5/docs.html
+      \endverb
+      \verb{urlraw}
+      \verb https://openrefine.org/docs
+      \endverb
+      \verb{url}
+      \verb https://openrefine.org/docs
+      \endverb
+      \keyw{Alignement,OpenRefine}
+    \endentry
+    \entry{ParagrapheUniqueNormes2011}{misc}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{title}{Paragraphe unique : {{Normes}} techniques relatives à la tenue de l'inventaire et du registre des dépôts ({{Articles D451-16}} à {{D451-21}})}
+      \field{urlday}{20}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/TLSC5GF3/LEGISCTA000024240927.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074236/LEGISCTA000024240927/#LEGISCTA000024240927
+      \endverb
+      \verb{url}
+      \verb https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074236/LEGISCTA000024240927/#LEGISCTA000024240927
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{PolitiqueQualiteDonnees}{misc}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{title}{Politique de qualité des données | {{BnF}} - {{Site}} institutionnel}
+      \field{urlday}{13}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/8QS8S9CA/politique-de-qualite-des-donnees.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.bnf.fr/fr/politique-de-qualite-des-donnees
+      \endverb
+      \verb{url}
+      \verb https://www.bnf.fr/fr/politique-de-qualite-des-donnees
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{poupeauDonneeNouvellePerspective2016}{incollection}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3589829689e3be332872995f39629943}{%
+           family={Poupeau},
+           familyi={P\bibinitperiod},
+           given={Gautier},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Éditions du Cercle de la Librairie}%
+      }
+      \strng{namehash}{3589829689e3be332872995f39629943}
+      \strng{fullhash}{3589829689e3be332872995f39629943}
+      \strng{bibnamehash}{3589829689e3be332872995f39629943}
+      \strng{authorbibnamehash}{3589829689e3be332872995f39629943}
+      \strng{authornamehash}{3589829689e3be332872995f39629943}
+      \strng{authorfullhash}{3589829689e3be332872995f39629943}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{booktitle}{{Vers de nouveaux catalogues}}
+      \field{issn}{0184-0886}
+      \field{langid}{french}
+      \field{shorttitle}{{La donnée}}
+      \field{title}{{La donnée : nouvelle perspective pour les bibliothèques}}
+      \field{urlday}{28}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \field{pages}{159\bibrangedash 171}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.3917/elec.berme.2016.01.0159
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/B8XAUBY2/vers-de-nouveaux-catalogues--9782765415138-page-159.html
+      \endverb
+      \verb{urlraw}
+      \verb https://shs.cairn.info/vers-de-nouveaux-catalogues--9782765415138-page-159
+      \endverb
+      \verb{url}
+      \verb https://shs.cairn.info/vers-de-nouveaux-catalogues--9782765415138-page-159
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{poupeauLacDonneesInfrastructure2024}{incollection}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3589829689e3be332872995f39629943}{%
+           family={Poupeau},
+           familyi={P\bibinitperiod},
+           given={Gautier},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=07dfffeba55c12d85ec7dd4994c402ed}{%
+           family={Scopsi},
+           familyi={S\bibinitperiod},
+           given={Claire},
+           giveni={C\bibinitperiod}}}%
+        {{hash=503076178a300a5f3a609abdabedc5ec}{%
+           family={Roullier},
+           familyi={R\bibinitperiod},
+           given={Clothilde},
+           giveni={C\bibinitperiod}}}%
+        {{hash=b6bcb144a940603a8298f78d3a3b46d5}{%
+           family={{Sin Blima-Barru}},
+           familyi={S\bibinitperiod},
+           given={Martine},
+           giveni={M\bibinitperiod}}}%
+        {{hash=5461edba191f8be76a45dc1ca3e78c0c}{%
+           family={Vasseur},
+           familyi={V\bibinitperiod},
+           given={Édouard},
+           giveni={É\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Pierrefitte-sur-Seine}%
+      }
+      \list{publisher}{1}{%
+        {Publications des Archives nationales}%
+      }
+      \strng{namehash}{3589829689e3be332872995f39629943}
+      \strng{fullhash}{3589829689e3be332872995f39629943}
+      \strng{bibnamehash}{3589829689e3be332872995f39629943}
+      \strng{authorbibnamehash}{3589829689e3be332872995f39629943}
+      \strng{authornamehash}{3589829689e3be332872995f39629943}
+      \strng{authorfullhash}{3589829689e3be332872995f39629943}
+      \strng{editorbibnamehash}{970fc667dcc2ace8a659daf0201ab0ad}
+      \strng{editornamehash}{75103642b042df91a261e725dfe2ef74}
+      \strng{editorfullhash}{970fc667dcc2ace8a659daf0201ab0ad}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Les nouveaux paradigmes de l'archive}}
+      \field{isbn}{978-2-86000-390-2}
+      \field{langid}{french}
+      \field{series}{{Actes}}
+      \field{title}{{Le «~lac de données~», une infrastructure technique pour déployer la gouvernance des données à l’Ina}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.4000/books.pan.7253
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/5A3HW4B7/Poupeau - 2024 - Le « lac de données », une infrastructure technique pour déployer la gouvernance des données à l’Ina.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://books.openedition.org/pan/7253
+      \endverb
+      \verb{url}
+      \verb https://books.openedition.org/pan/7253
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{ProductionParticipative}{article}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{abstract}{La production participative, aussi appelée crowdsourcing, production par les pairs ou externalisation ouverte, est l'utilisation du travail, de la créativité, de l'intelligence et du savoir-faire d'un grand nombre de personnes pour réaliser certaines tâches traditionnellement effectuées par un employé ou un entrepreneur. Cela se fait par un appel à un public ciblé (quand un niveau minimal d'expertise est nécessaire) ou par un appel ouvert à un large public. Le travail est éventuellement, mais pas nécessairement, rémunéré. Il peut s'agir d’externaliser la production d’une connaissance autrefois produite au sein d’une entreprise ou d’une organisation, ou de démarches plus innovantes menées à l’initiative même des utilisateurs. C'est un des domaines émergents de la gestion des connaissances. Il existe de nombreuses formes, outils, buts et stratégies de la production participative. Le travail est en général mené collaborativement. Cette forme de travail numérisé se distingue ainsi de la production participative, lequel s'effectue individuellement et en parallèle. Dans une approche économique, il peut s'agir de remplir une tâche au moindre coût ou de développer collaborativement une resource utile à ses usagers et au grand public. Certaines démarches dites de sciences participatives et sciences citoyennes existent. Ces démarches visent à acquérir un plus grand nombre de données, par exemple sur des échelles géographiques qui seraient autrement inaccessibles à des chercheurs insuffisamment nombreux ou ne pouvant faire preuve d'ubiquité (dans le domaine de l'astronomie, des sciences sociales ou des sciences environnementales).}
+      \field{annotation}{Page Version ID: 225084894}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Production participative}}
+      \field{urlday}{23}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/X57WBXPA/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Production_participative&oldid=225084894
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Production_participative&oldid=225084894
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{ProtocoleOAIPMH}{misc}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{abstract}{BnF - Site institutionnel}
+      \field{journaltitle}{BnF - Site institutionnel}
+      \field{langid}{french}
+      \field{title}{{Protocole OAI-PMH}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/HLKUGNQP/protocole-oai-pmh.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.bnf.fr/fr/protocole-oai-pmh
+      \endverb
+      \verb{url}
+      \verb https://www.bnf.fr/fr/protocole-oai-pmh
+      \endverb
+    \endentry
+    \entry{QuestCeQue}{misc}{}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le modèle IFLA LRM modifie la structuration des données des catalogues de bibliothèques pour favoriser la recherche d’information sur le web.}
+      \field{journaltitle}{Transition bibliographique - Programme national}
+      \field{langid}{french}
+      \field{title}{{Qu'est-ce que le modèle IFLA LRM ?}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.transition-bibliographique.fr/enjeux/definition-ifla-lrm/
+      \endverb
+      \verb{url}
+      \verb https://www.transition-bibliographique.fr/enjeux/definition-ifla-lrm/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{QuickStatements}{misc}{}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labeltitlesource}{title}
+      \field{abstract}{outil pour Wikidata}
+      \field{langid}{french}
+      \field{title}{{QuickStatements}}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/63PCHA9R/Q20084080.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Q20084080
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Q20084080
+      \endverb
+    \endentry
+    \entry{QuickStatements30MetaWiki}{misc}{}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{{{QuickStatements}} 3.0 - {{Meta-Wiki}}}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/BKVBITFX/QuickStatements_3.html
+      \endverb
+      \verb{urlraw}
+      \verb https://meta.wikimedia.org/wiki/QuickStatements_3.0
+      \endverb
+      \verb{url}
+      \verb https://meta.wikimedia.org/wiki/QuickStatements_3.0
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{ReconcilableDataSources}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{abstract}{OpenRefine is a free, open source power tool for working with messy data and improving it - OpenRefine/OpenRefine}
+      \field{journaltitle}{GitHub}
+      \field{langid}{english}
+      \field{title}{Reconcilable {{Data Sources}}}
+      \field{urlday}{17}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/6UKY3KFZ/Reconcilable-Data-Sources.html
+      \endverb
+      \verb{urlraw}
+      \verb https://github.com/OpenRefine/OpenRefine/wiki/Reconcilable-Data-Sources
+      \endverb
+      \verb{url}
+      \verb https://github.com/OpenRefine/OpenRefine/wiki/Reconcilable-Data-Sources
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{ReconcilingWikibaseOpenRefine2023}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The Wikidata reconciliation service for OpenRefine supports:}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{title}{Reconciling with {{Wikibase}} | {{OpenRefine}}}
+      \field{urlday}{17}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/BQRSA63L/reconciling.html
+      \endverb
+      \verb{urlraw}
+      \verb https://openrefine.org/docs/manual/wikibase/reconciling
+      \endverb
+      \verb{url}
+      \verb https://openrefine.org/docs/manual/wikibase/reconciling
+      \endverb
+      \keyw{Alignement}
+    \endentry
+    \entry{RecordsContextsNouveau}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{shorttitle}
+      \field{journaltitle}{FranceArchives}
+      \field{langid}{french}
+      \field{shorttitle}{{Records in Contexts}}
+      \field{title}{{Records in Contexts : un nouveau modèle de description archivistique}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/HY2WE4GJ/334841641.html
+      \endverb
+      \verb{urlraw}
+      \verb https://francearchives.gouv.fr/fr/article/334841641
+      \endverb
+      \verb{url}
+      \verb https://francearchives.gouv.fr/fr/article/334841641
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{RegArts}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{title}{Reg-{{Arts}}}
+      \field{urlday}{6}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/ET5Q5NWX/regarts.huma-num.fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://regarts.huma-num.fr/
+      \endverb
+      \verb{url}
+      \verb https://regarts.huma-num.fr/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{RegArtsPropos}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{title}{{{Reg}}⋅{{Arts}} : {{À}} propos}
+      \field{urlday}{6}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://regarts.huma-num.fr/a-propos
+      \endverb
+      \verb{url}
+      \verb https://regarts.huma-num.fr/a-propos
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{ReglementUE20222022}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{month}{5}
+      \field{title}{{Règlement (UE) 2022/868 du Parlement européen et du Conseil du 30~mai 2022 portant sur la gouvernance européenne des données et modifiant le règlement (UE) 2018/1724 (règlement sur la gouvernance des données) (Texte présentant de l’intérêt pour l’EEE)}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/Z2X2L7HI/2022 - Règlement (UE) 2022868 du Parlement européen et du Conseil du 30 mai 2022 portant sur la gouvernanc.pdf;/home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/VHMB7MSJ/fra.html
+      \endverb
+      \verb{urlraw}
+      \verb http://data.europa.eu/eli/reg/2022/868/oj/fra
+      \endverb
+      \verb{url}
+      \verb http://data.europa.eu/eli/reg/2022/868/oj/fra
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{ReglementGouvernanceDonnees}{article}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le Règlement sur la gouvernance des données aussi dénommé Loi sur la gouvernance des données (ou encore DGA pour Data Governance Act) est un règlement proposé par la Commission européenne, visant à créer un cadre facilitant la disponibilité et le partage sécurisé (et en confiance) de données (des organismes publics, des entreprises privées et des citoyens) au sein de l'Union européenne. Ses enjeux sont qualitatifs, mais aussi quantitatifs (le volume de données produit dans le monde devrait passer de 33 zettaoctets en 2018 à 175 en 2025 (1 zettaoctet représente un billion de gigaoctets) note le Parlement européen, qui s'attend aussi à une augmentation de la productivité du travail liée à l'IA (de 11 \% en 2023 à 37 \% avant 2035, d'après une estimation de l'EP Think Tank faite en 2020 mais qui n'avait pas anticipé l'explosion de l'IA générative). Ce règlement de l'Union européenne a été adopté le 25 novembre 2022 et a reçu l'accord du Parlement et du Conseil de l'UE le 30 novembre. Il est applicable depuis septembre 2023.}
+      \field{annotation}{Page Version ID: 224722415}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Règlement sur la gouvernance des données}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/UTYZN8S5/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=R%C3%A8glement_sur_la_gouvernance_des_donn%C3%A9es&oldid=224722415
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=R%C3%A8glement_sur_la_gouvernance_des_donn%C3%A9es&oldid=224722415
+      \endverb
+    \endentry
+    \entry{RepertoireArtistesPersonnalites}{misc}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeltitlesource}{title}
+      \field{title}{Répertoire des artistes et personnalités | {{Musée}} d'{{Orsay}}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/LSP3GSWK/repertoire-artistes-personnalites.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites
+      \endverb
+      \verb{url}
+      \verb https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites
+      \endverb
+      \keyw{Orsay}
+    \endentry
+    \entry{SchemaorgSchemaorg}{misc}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{title}{Schema.org - {{Schema}}.org}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/RRX5K4RA/schema.org.html
+      \endverb
+      \verb{urlraw}
+      \verb https://schema.org/
+      \endverb
+      \verb{url}
+      \verb https://schema.org/
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{ScoringMechanismOpenRefineWikibase}{misc}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{title}{Scoring mechanism — {{OpenRefine-Wikibase}} reconciliation interface 1.0 documentation}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/YD3FFZV4/scoring.html
+      \endverb
+      \verb{urlraw}
+      \verb https://openrefine-wikibase.readthedocs.io/en/latest/scoring.html
+      \endverb
+      \verb{url}
+      \verb https://openrefine-wikibase.readthedocs.io/en/latest/scoring.html
+      \endverb
+      \keyw{Alignement,Generation proposition alignement,OpenRefine,Service de réconciliation}
+    \endentry
+    \entry{serdaconseilRapportGouvernanceLinformation2025}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6a5364d1adceb56488c7a113a697246e}{%
+           family={{Serda Conseil}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6a5364d1adceb56488c7a113a697246e}
+      \strng{fullhash}{6a5364d1adceb56488c7a113a697246e}
+      \strng{bibnamehash}{6a5364d1adceb56488c7a113a697246e}
+      \strng{authorbibnamehash}{6a5364d1adceb56488c7a113a697246e}
+      \strng{authornamehash}{6a5364d1adceb56488c7a113a697246e}
+      \strng{authorfullhash}{6a5364d1adceb56488c7a113a697246e}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{DECOUVREZ LE 14ème RAPPORT ANNUEL / RAPPORT GOUVERNANCE DE L’INFORMATION NUMÉRIQUE, DES DATAS ET DE L’IA}
+      \field{langid}{french}
+      \field{month}{1}
+      \field{number}{14e}
+      \field{title}{{Rapport de la gouvernance de l'information numérique, des datas et de l'IA}}
+      \field{type}{techreport}
+      \field{urlday}{28}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \field{pages}{56}
+      \range{pages}{1}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/W2DSZLIW/004059613353fdba67430.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.calameo.com/read/004059613353fdba67430?authid=d1nnc9jqNx9p
+      \endverb
+      \verb{url}
+      \verb https://www.calameo.com/read/004059613353fdba67430?authid=d1nnc9jqNx9p
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{SmithsonianLibrariesArchivesb}{misc}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{shorttitle}
+      \field{langid}{american}
+      \field{shorttitle}{Smithsonian {{Libraries}} and {{Archives}} \& {{Wikidata}}}
+      \field{title}{Smithsonian {{Libraries}} and {{Archives}} \& {{Wikidata}}: {{Adding Artist Files}} to {{Wikidata}} – {{Smithsonian Libraries}} and {{Archives}} / {{Unbound}}}
+      \field{urlday}{18}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/4XGSSRUV/wikidata-artists-files.html
+      \endverb
+      \verb{urlraw}
+      \verb https://blog.library.si.edu/blog/2022/05/18/wikidata-artists-files/
+      \endverb
+      \verb{url}
+      \verb https://blog.library.si.edu/blog/2022/05/18/wikidata-artists-files/
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{SPARQLWikidataQuery}{misc}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{{SPARQL/Wikidata Query Service — Wikibooks}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/KJS7PMVD/Wikidata_Query_Service.html
+      \endverb
+      \verb{urlraw}
+      \verb https://en.wikibooks.org/wiki/SPARQL/Wikidata_Query_Service
+      \endverb
+      \verb{url}
+      \verb https://en.wikibooks.org/wiki/SPARQL/Wikidata_Query_Service
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{SpecificationsFonctionnellesNotices}{article}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Les spécifications fonctionnelles des notices bibliographiques ou fonctionnalités requises des notices bibliographiques (en anglais Functional Requirements for Bibliographic Records, FRBR) sont une modélisation conceptuelle des informations contenues dans les notices bibliographiques des bibliothèques. Elles ont été développées par un groupe d'experts de l'IFLA de 1991 à 1997, approuvées en 1997 par le Comité permanent de la Section de catalogage de l’IFLA et publiées en 1998. Les FRBR ne sont pas une norme de description bibliographique, comme les normes ISBD ou AACR, ni un format d'encodage comme Unimarc, mais décrivent les informations d'une notice bibliographique d'un point de vue logique en utilisant le modèle entité-association. Le modèle conceptuel FRBR a été progressivement remplacé, entre 2015 et 2017, par le modèle intégré IFLA-LRM, qui harmonise et consolide les trois modèles développés séparément par l'IFLA : FRBR pour les données bibliographiques, FRAD pour les données d’autorité et FRSAD pour les données d’autorité matière.}
+      \field{annotation}{Page Version ID: 222724835}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Spécifications fonctionnelles des notices bibliographiques}}
+      \field{urlday}{26}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/4BC6MJMG/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Sp%C3%A9cifications_fonctionnelles_des_notices_bibliographiques&oldid=222724835
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Sp%C3%A9cifications_fonctionnelles_des_notices_bibliographiques&oldid=222724835
+      \endverb
+    \endentry
+    \entry{StatisticsWikidata}{misc}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{title}{Statistics - {{Wikidata}}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/E5K5RGRD/SpecialStatistics.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Special:Statistics
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Special:Statistics
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{StructuredQueryLanguage}{article}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{abstract}{SQL (sigle pour Structured Query Language, « langage de requêtes structurées ») est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles. Outre le langage de manipulation des données : le langage de définition des données permet de créer et de modifier l'organisation des données dans la base de données, le langage de contrôle de transaction permet de commencer et de terminer des transactions, le langage de contrôle des données permet d'autoriser ou d'interdire l'accès à certaines données (base, table, enregistrement) à certaines personnes. Créé en 1974, normalisé depuis 1986, le langage est reconnu par la grande majorité des systèmes de gestion de bases de données relationnelles (SGBDR) du marché. SQL fait partie de la même famille que les langages ALPHA (dont il est le descendant), SQUARE, QUEL (intégré à Ingres) ou QBE (Zloof). Il a été appelé SEQUEL à sa naissance, mais ce nom a été changé en SQL parce que SEQUEL était une marque déposée de l'avionneur Hawker-Siddeley.}
+      \field{annotation}{Page Version ID: 227998039}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Structured Query Language}}
+      \field{urlday}{27}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/MZYENQQK/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Structured_Query_Language&oldid=227998039
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Structured_Query_Language&oldid=227998039
+      \endverb
+    \endentry
+    \entry{TemplateAncientWorld}{misc}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{title}{Template:{{Ancient}} world properties — {{Wikidata}}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/EUY9A6M4/TemplateAncient_world_properties.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Template:Ancient_world_properties
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Template:Ancient_world_properties
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{RelationalDatabaseIBM}{misc}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A new theory of structureless data retrieval spawned a multibillion-dollar industry and unleashed our modern world}
+      \field{langid}{english}
+      \field{title}{The relational database | {{IBM}}}
+      \field{urlday}{27}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/SQNIGKV7/relational-database.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.ibm.com/history/relational-database
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/history/relational-database
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{UniformResourceLocator}{article}{}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Une ou un URL (sigle de l'anglais : Uniform Resource Locator, littéralement « localisateur uniforme de ressource »), informellement appelée adresse web, est une chaîne de caractères qui indique sous une forme standardisée comment accéder à une ressource du World Wide Web à travers Internet. Les URL commencent par un protocole Internet suivi du caractère deux-points ; la suite est souvent constituée d'un nom de domaine et d'un chemin d'accès. Conceptuellement, une URL donne la localisation d'une ressource, sans garantir que la ressource s'y trouve, d'où le risque de lien mort. Il existe un autre type de chaîne qui identifient des ressources indépendamment de leur localisation, Uniform Resource Name (URN). URL et URN sont chacune un sous-ensemble des identifiants uniformes de ressource (Uniform Resource Identifier, URI). Tous ces identifiants sont standardisés par Request for comments (RFC), dont le RFC 3986.}
+      \field{annotation}{Page Version ID: 227298870}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Uniform Resource Locator}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/76E3IXHU/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Uniform_Resource_Locator&oldid=227298870
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Uniform_Resource_Locator&oldid=227298870
+      \endverb
+    \endentry
+    \entry{vantzelfdeRKDResearchDigital2024}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=abf57a75f358436d7fb9c2e63c35d5b7}{%
+           family={{van ‘t Zelfde}},
+           familyi={v\bibinitperiod},
+           given={Reinier},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3645a5bf92c8664c098f2673a2517dc3}{%
+           family={Verheusen},
+           familyi={V\bibinitperiod},
+           given={Astrid},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {LIBER}%
+      }
+      \strng{namehash}{0839a656f0fcebc30fb7196b1d071c59}
+      \strng{fullhash}{0839a656f0fcebc30fb7196b1d071c59}
+      \strng{bibnamehash}{0839a656f0fcebc30fb7196b1d071c59}
+      \strng{authorbibnamehash}{0839a656f0fcebc30fb7196b1d071c59}
+      \strng{authornamehash}{0839a656f0fcebc30fb7196b1d071c59}
+      \strng{authorfullhash}{0839a656f0fcebc30fb7196b1d071c59}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le RKD, Institut néerlandais d’histoire de l’art, est le centre de connaissances des arts visuels aux Pays-Bas et fournit un accès mondial à la connaissance, à la recherche et à l’information pour la communauté universitaire, les musées et le grand public. Le RKD acquiert, gère, recherche, relie et présente des connaissances et de l’information sur l’histoire de l’art, tout en cherchant activement à impliquer les gens dans le développement et les propositions d’améliorations futures des services numériques et de la sensibilisation.}
+      \field{annotation}{Last Modified: 2024-06-24}
+      \field{langid}{english}
+      \field{month}{6}
+      \field{title}{{{RKD Research The Digital Hub}} for {{Art Historical Research}}}
+      \field{type}{text}
+      \field{urlday}{20}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/523F4BNR/73130-rkd-research-the-digital-hub-for-art-historical-research.pdf;/home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/IBLUWT4G/73130-rkd-research-the-digital-hub-for-art-historical-research.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.enssib.fr/bibliotheque-numerique/notices/73130-rkd-research-the-digital-hub-for-art-historical-research
+      \endverb
+      \verb{url}
+      \verb https://www.enssib.fr/bibliotheque-numerique/notices/73130-rkd-research-the-digital-hub-for-art-historical-research
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{VIAFAccesFacile2024}{misc}{}
+      \list{publisher}{1}{%
+        {OCLC}%
+      }
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Le VIAF (Virtual International Authority File) combine plusieurs fichiers d'autorités de noms en un seul service d'autorités hébergé par OCLC. Le but du service est de réduire les coûts et d'augmenter l'utilité des fichiers d'autorités des bibliothèques en associant et en liant les fichiers d'autorités largement utilisés et en mettant ces informations en ligne.}
+      \field{annotation}{Last Modified: 2024-11-27}
+      \field{journaltitle}{VIAF~: accès facile à des fichiers d'autorités de noms | OCLC}
+      \field{langid}{canadien}
+      \field{month}{11}
+      \field{shorttitle}{{VIAF}}
+      \field{title}{{VIAF : accès facile à des fichiers d'autorités de noms}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/YEWTS8BX/viaf.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.oclc.org/fr/viaf.html
+      \endverb
+      \verb{url}
+      \verb https://www.oclc.org/fr/viaf.html
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{vrandecicWikidataMaking2023}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e45ed1115b5773b6355eb03f326041a4}{%
+           family={Vrandečić},
+           familyi={V\bibinitperiod},
+           given={Denny},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=37d70aa41bcb9b53d74b7f26817c4c37}{%
+           family={Pintscher},
+           familyi={P\bibinitperiod},
+           given={Lydia},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8931f7159189bd5bb189e807247da718}{%
+           family={Krötzsch},
+           familyi={K\bibinitperiod},
+           given={Markus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York, NY, USA}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computing Machinery}%
+      }
+      \strng{namehash}{c4924860809b6fa89acdbadd0a57d567}
+      \strng{fullhash}{c4924860809b6fa89acdbadd0a57d567}
+      \strng{bibnamehash}{c4924860809b6fa89acdbadd0a57d567}
+      \strng{authorbibnamehash}{c4924860809b6fa89acdbadd0a57d567}
+      \strng{authornamehash}{c4924860809b6fa89acdbadd0a57d567}
+      \strng{authorfullhash}{c4924860809b6fa89acdbadd0a57d567}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Wikidata, now a decade old, is the largest public knowledge graph, with data on more than 100 million concepts contributed by over 560,000 editors. It is widely used in applications and research. At its launch in late 2012, however, it was little more than a hopeful new Wikimedia project, with no content, almost no community, and a severely restricted platform. Seven years earlier still, in 2005, it was merely a rough idea of a few PhD students, a conceptual nucleus that had yet to pick up many important influences from others to turn into what is now called Wikidata. In this paper, we try to recount this remarkable journey, and we review what has been accomplished, what has been given up on, and what is yet left to do for the future.}
+      \field{booktitle}{Companion {{Proceedings}} of the {{ACM Web Conference}} 2023}
+      \field{isbn}{978-1-4503-9419-2}
+      \field{month}{4}
+      \field{series}{{{WWW}} '23 {{Companion}}}
+      \field{shorttitle}{Wikidata}
+      \field{title}{Wikidata: {{The Making Of}}}
+      \field{urlday}{8}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \field{pages}{615\bibrangedash 624}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1145/3543873.3585579
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/CYPRRAMI/Vrandečić et al. - 2023 - Wikidata The Making Of.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/10.1145/3543873.3585579
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/10.1145/3543873.3585579
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WebSemantiqueModele}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Web sémantique et modèle de données}
+      \field{urlday}{28}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://data.bnf.fr/fr/semanticweb
+      \endverb
+      \verb{url}
+      \verb https://data.bnf.fr/fr/semanticweb
+      \endverb
+      \keyw{Web et Web Sémantique}
+    \endentry
+    \entry{WelcomeDocumentationOpenRefineWikibase}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Welcome to the documentation of the {{OpenRefine-Wikibase}} reconciliation interface — {{OpenRefine-Wikibase}} reconciliation interface 1.0 documentation}
+      \field{urlday}{24}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/LULD25VH/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://openrefine-wikibase.readthedocs.io/en/latest/index.html
+      \endverb
+      \verb{url}
+      \verb https://openrefine-wikibase.readthedocs.io/en/latest/index.html
+      \endverb
+      \keyw{Alignement,Generation proposition alignement,OpenRefine}
+    \endentry
+    \entry{WhatLIDO}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Go to “LIDO overview” Go to “LIDO Schema” What is LIDO LIDO – Lightweight Information Describing Objects is a format for contributing collection objects information for resource discovery. The LIDO XML schema is intended for delivering metadata, for use in a variety of online services, from an organization’s online collections database to portals of aggregated …}
+      \field{journaltitle}{ICOM DOCUMENTATION}
+      \field{langid}{american}
+      \field{title}{What is {{LIDO}}?}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/Q8FMHZ5X/what-is-lido.html
+      \endverb
+      \verb{urlraw}
+      \verb https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/about-lido/what-is-lido/
+      \endverb
+      \verb{url}
+      \verb https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/about-lido/what-is-lido/
+      \endverb
+      \keyw{Données}
+    \endentry
+    \entry{Wikibase}{article}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikibase is a set of software tools for working with versioned semi-structured data in a central repository. It is based upon JSON instead of the unstructured data of wikitext normally used in MediaWiki. It stores and organizes information that can be collaboratively edited and read by humans and by computers, translated into multiple languages and shared with the rest of the world as part of the Linked Open Data (LOD) web. It is primary made up of two MediaWiki extensions, the Wikibase Repository, an extension for storing and managing data, and the Wikibase Client which allows for the retrieval and embedding of structured data from a Wikibase repository. It was developed for and is used by Wikidata, by Wikimedia Deutschland. The data model for Wikibase links consists of "entities" which include individual "items", labels or identifiers to describe them (potentially in multiple languages), and semantic statements that attribute "properties" to the item. These properties may either be other items within the database, textual information or other semi structured information. Wikibase has a JavaScript-based user interface, a fully features API, and provides exports of all or subsets of data in many formats. Projects using it include Wikidata, Wikimedia Commons, Europeana's Project, Lingua Libre, FactGrid, the OpenStreetMap wiki, and wikibase.cloud.}
+      \field{annotation}{Page Version ID: 1300524437}
+      \field{journaltitle}{Wikipedia}
+      \field{langid}{english}
+      \field{title}{Wikibase}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/U6UVIJSG/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/w/index.php?title=Wikibase&oldid=1300524437
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/w/index.php?title=Wikibase&oldid=1300524437
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{Wikidata}{article}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikidata est une base de connaissances librement améliorable, conçue pour centraliser les données utilisées par les différents projets du mouvement Wikimédia. Une mise à jour d'une fiche Wikidata se répercute automatiquement sur toutes les pages de projets Wikimédia qui y font appel. Plus largement, Wikidata est destiné à fournir une source commune de données objectives, telles que les dates de naissance de personnalités ou le produit intérieur brut des pays.}
+      \field{annotation}{Page Version ID: 225737951}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Wikidata}}
+      \field{urlday}{28}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/JN6K79RG/Wikidata.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Wikidata&oldid=225737951
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Wikidata&oldid=225737951
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{Wikidataa}{article}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikidata is a collaboratively edited multilingual knowledge graph hosted by the Wikimedia Foundation. It is a common source of open data that Wikimedia projects such as Wikipedia, and anyone else, are able to use under the CC0 public domain license. Wikidata is a wiki powered by the software MediaWiki, including its extension for semi-structured data, the Wikibase. As of early 2025, Wikidata had 1.65 billion item statements (semantic triples).}
+      \field{annotation}{Page Version ID: 1310468402}
+      \field{journaltitle}{Wikipedia}
+      \field{langid}{english}
+      \field{title}{Wikidata}
+      \field{urlday}{10}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/HQJQPAYQ/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/w/index.php?title=Wikidata&oldid=1310468402
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/w/index.php?title=Wikidata&oldid=1310468402
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WikidataExternalIdentifiers}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Wikidata:{{External}} identifiers — {{Wikidata}}}
+      \field{urlday}{13}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/QCA4RVZW/WikidataExternal_identifiers.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Wikidata:External_identifiers
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Wikidata:External_identifiers
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WikidataGlossaireWikidata}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Wikidata:{{Glossaire}} — {{Wikidata}}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/G3JXUV54/fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Wikidata:Glossary/fr
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Wikidata:Glossary/fr
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WikidataServiceRequetes}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Wikidata:service des requêtes {{SPARQL}}/optimisation de la requête — {{Wikidata}}}
+      \field{urlday}{22}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/WCCDFWS9/fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/query_optimization/fr
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/query_optimization/fr
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WikidataUtilisateursAutoconfirmes}{misc}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Wikidata:{{Utilisateurs}} autoconfirmés — {{Wikidata}}}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/29BQHJAS/fr.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.wikidata.org/wiki/Wikidata:Autoconfirmed_users/fr
+      \endverb
+      \verb{url}
+      \verb https://www.wikidata.org/wiki/Wikidata:Autoconfirmed_users/fr
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+    \entry{WikimediaCommons}{article}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wikimedia Commons (souvent nommé Commons) est une bibliothèque numérique collaborative et gratuite lancée en 2004. Elle héberge des images, des sons, d'autres médias audiovisuels et des données JSON. Elle centralise des médias tels que photographies, dessins, schémas, fichiers son, partitions, cartes géographiques, textes écrits et parlés, animations et vidéos, objets 3D qui ont une utilité pour les projets du mouvement Wikimédia. En novembre 2023, elle passe la barre des 100 millions de fichiers hébergés. Cette bibliothèque multimédia propose uniquement un contenu libre, publié soit sous licence libre, soit dans le domaine public aux États-Unis, dans le pays d'origine de l'œuvre, et dans celui du contributeur l'ajoutant au site. Sa politique de licence libre a obligé le monde juridique à prendre position sur les droits d'auteur d'œuvres créées par des non-humains lors de la controverse du selfie du macaque. Wikimedia Commons collabore avec des médiathèques afin de diffuser plus largement leurs fonds d'images libres, à travers Wikipédia notamment. Ces images, dont beaucoup ont une valeur historique, servent ensuite d'illustrations à des articles de Wikipédia, des sites web et des journaux en ligne. Ce type de collaboration offre à ces bibliothèques et musées une plus grande diffusion de leur fonds d'images, et une révision de ces fonds par les internautes qui signalent les erreurs comme des descriptions incorrectes ou des confusions entre auteurs homonymes, et permettent la correction des autorités, les biographies succinctes identifiant les auteurs dans une collection d'archives. Afin d'augmenter le nombre d'images libres disponibles pour illustrer les articles, le concours photographique international Wiki Loves Earth propose de prendre des photos ayant pour sujet le patrimoine naturel, puis à les téléverser dans Wikimedia Commons.}
+      \field{annotation}{Page Version ID: 227567500}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{Wikimedia Commons}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/BPG3HNIV/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=Wikimedia_Commons&oldid=227567500
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=Wikimedia_Commons&oldid=227567500
+      \endverb
+    \endentry
+    \entry{WorldWideWeb}{article}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Le World Wide Web (/ˌwɜːld waɪd ˈweb/), abrégé en WWW, W3, le Web, la toile mondiale ou simplement la toile, est un système hypertexte public fonctionnant sur Internet. Le Web permet de consulter, à l'aide d'un navigateur, des pages regroupées en sites. Web signifie littéralement « toile (d’araignée) », image représentant les hyperliens qui lient les pages web entre elles. Le Web est une des applications d’Internet, qui est distincte d’autres applications comme le courrier électronique, la visioconférence et le partage de fichiers en pair à pair. Inventé en 1989-1990 au CERN par Tim Berners-Lee épaulé de Robert Cailliau, le Web a popularisé Internet. Depuis, le Web est fréquemment confondu avec Internet ; en particulier, le mot toile est souvent utilisé dans les textes non techniques sans que l'on sache toujours si l'auteur désigne le Web ou Internet.}
+      \field{annotation}{Page Version ID: 227641401}
+      \field{journaltitle}{Wikipédia}
+      \field{langid}{french}
+      \field{title}{{World Wide Web}}
+      \field{urlday}{1}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/GGZDB88T/index.html
+      \endverb
+      \verb{urlraw}
+      \verb https://fr.wikipedia.org/w/index.php?title=World_Wide_Web&oldid=227641401
+      \endverb
+      \verb{url}
+      \verb https://fr.wikipedia.org/w/index.php?title=World_Wide_Web&oldid=227641401
+      \endverb
+    \endentry
+    \entry{xuFinetunedLLMsKnow2023}{misc}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=91ae306ceb6cd953b02adad3ba521dd2}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Silei},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3a00a635544b656620a0ef0d172def14}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Shicheng},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9259db42c642898179426f2a45a009b9}{%
+           family={Culhane},
+           familyi={C\bibinitperiod},
+           given={Theo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b1ac7f201363c7f644519b386040a824}{%
+           family={Pertseva},
+           familyi={P\bibinitperiod},
+           given={Elizaveta},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a51ddc90eaed2729fa35bdd3d61c064}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Meng-Hsi},
+           giveni={M\bibinithyphendelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e81552697fc28291a3bda17d3ddb02ac}{%
+           family={Semnani},
+           familyi={S\bibinitperiod},
+           given={Sina\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2935cefbbdea2e46ed9635bd5cf1db28}{%
+           family={Lam},
+           familyi={L\bibinitperiod},
+           given={Monica\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{fb35564181d7b040712a9b230e990ec0}
+      \strng{fullhash}{a842e8fd99f61b698bae437881fa66d8}
+      \strng{bibnamehash}{a842e8fd99f61b698bae437881fa66d8}
+      \strng{authorbibnamehash}{a842e8fd99f61b698bae437881fa66d8}
+      \strng{authornamehash}{fb35564181d7b040712a9b230e990ec0}
+      \strng{authorfullhash}{a842e8fd99f61b698bae437881fa66d8}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{While large language models (LLMs) can answer many questions correctly, they can also hallucinate and give wrong answers. Wikidata, with its over 12 billion facts, can be used to ground LLMs to improve their factuality. This paper presents WikiWebQuestions, a high-quality question answering benchmark for Wikidata. Ported over from WebQuestions for Freebase, it consists of real-world data with SPARQL annotation. This paper presents a few-shot sequence-to-sequence semantic parser for Wikidata. We modify SPARQL to use the unique domain and property names instead of their IDs. We train the parser to use either the results from an entity linker or mentions in the query. We fine-tune LLaMA by adding the few-shot training data to that used to fine-tune Alpaca. Our experimental results demonstrate the effectiveness of this methodology, establishing a strong baseline of 76\% and 65\% answer accuracy in the dev and test sets of WikiWebQuestions, respectively. By pairing our semantic parser with GPT-3, we combine verifiable results with qualified GPT-3 guesses to provide useful answers to 96\% of the questions in dev. We also show that our method outperforms the state-of-the-art for the QALD-7 Wikidata dataset by 3.6\% in F1 score.}
+      \field{eprintclass}{cs}
+      \field{eprinttype}{arXiv}
+      \field{month}{11}
+      \field{number}{arXiv:2305.14202}
+      \field{title}{Fine-tuned {{LLMs Know More}}, {{Hallucinate Less}} with {{Few-Shot Sequence-to-Sequence Semantic Parsing}} over {{Wikidata}}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2305.14202
+      \endverb
+      \verb{eprint}
+      \verb 2305.14202
+      \endverb
+      \verb{file}
+      \verb /home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/MQIRYQKS/Xu et al. - 2023 - Fine-tuned LLMs Know More, Hallucinate Less with Few-Shot Sequence-to-Sequence Semantic Parsing over.pdf;/home/port-pret-etu01/snap/zotero-snap/common/Zotero/storage/3GSVANFV/2305.html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2305.14202
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2305.14202
+      \endverb
+      \keyw{Wikidata}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

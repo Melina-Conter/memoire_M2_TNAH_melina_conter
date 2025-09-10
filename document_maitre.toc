@@ -1,0 +1,65 @@
+\acswitchoff 
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Résumé}{i}{chapter*.1}%
+\contentsline {paragraph}{En français}{i}{section*.2}%
+\contentsline {paragraph}{In english}{i}{section*.3}%
+\contentsline {chapter}{Remerciements}{iii}{chapter*.4}%
+\contentsline {chapter}{Bibliographies thématiques}{v}{chapter*.5}%
+\contentsline {chapter}{Introduction}{xiii}{chapter*.11}%
+\contentsline {part}{I\hspace {1em}Wikidata : une concrétisation du Web de données pour les institutions patrimoniales et culturelles}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}L’Évolution des pratiques documentaires et de valorisation de la donnée en institutions culturelles et patrimoniales}{5}{chapter.1}%
+\contentsline {section}{\numberline {I.}Les référentiels et la notice documentaire : les fondations des systèmes documentaires en institutions culturelles}{5}{section.1.1}%
+\contentsline {section}{\numberline {II.}L’émergence des normes, formats et modèles communs : des réseaux et des échanges nationaux et internationaux}{9}{section.1.2}%
+\contentsline {section}{\numberline {III.}L’agrégation et l’interopérabilité : une volonté de mutualisation et de valorisation transversale}{12}{section.1.3}%
+\contentsline {chapter}{\numberline {2}Le Web de donnée et le Web sémantique}{17}{chapter.2}%
+\contentsline {section}{\numberline {I.}Du Web documentaire au Web de données}{17}{section.2.1}%
+\contentsline {section}{\numberline {II.}L’influence du Web de données sur les pratiques institutionnelles}{22}{section.2.2}%
+\contentsline {chapter}{\numberline {3}Le choix de Wikidata : un hub d’identifiants d’autorité}{27}{chapter.3}%
+\contentsline {section}{\numberline {I.}Un projet au croisement de l'\textit {Open Data} et du Web de données}{27}{section.3.1}%
+\contentsline {section}{\numberline {II.}Une expansion massive}{32}{section.3.2}%
+\contentsline {part}{II\hspace {1em}Création d'un processus d’alignement vers Wikidata : les étapes clés}{37}{part.2}%
+\contentsline {chapter}{\numberline {4}Le \textit {Mapping} : facteurs d'influence sur l'état de la donnée et établissement des liens sémantiques}{41}{chapter.4}%
+\contentsline {section}{\numberline {I.}La gouvernance des données en institution culturelle}{41}{section.4.1}%
+\contentsline {section}{\numberline {II.}Wikidata : web sémantique et pratiques éditoriales collaboratives}{49}{section.4.2}%
+\contentsline {section}{\numberline {III.}Le \textit {mapping} : correspondances sémantiques et formats des données}{54}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Génération de propositions d’alignement : les outils et leurs contraintes}{61}{chapter.5}%
+\contentsline {section}{\numberline {I.}Les outils les plus communs et leur fonctionnement général}{61}{section.5.1}%
+\contentsline {section}{\numberline {II.}Comment choisir le bon outil ?}{63}{section.5.2}%
+\contentsline {section}{\numberline {III.}Import du jeu de donnée, prétraitement, paramétrage de l'outil de réconciliation et extraction des résultats}{67}{section.5.3}%
+\contentsline {chapter}{\numberline {6}L’enjeu de la validation : l'application 2AMO}{75}{chapter.6}%
+\contentsline {section}{\numberline {I.}La mise en place d'une méthode de validation}{76}{section.6.1}%
+\contentsline {section}{\numberline {II.}Le choix d'une validation scientifique interne}{78}{section.6.2}%
+\contentsline {section}{\numberline {III.}Un spectre entre l’automatisation complète et la validation manuelle}{86}{section.6.3}%
+\contentsline {part}{III\hspace {1em}Quelle pérennité pour les alignements avec Wikidata ?}{91}{part.3}%
+\contentsline {chapter}{\numberline {7}La pérennité des alignements et du processus}{95}{chapter.7}%
+\contentsline {section}{\numberline {I.}Processus d’alignement ponctuel ou réitérable ?}{96}{section.7.1}%
+\contentsline {section}{\numberline {II.}Volatilité des données Wikidata et institutionnelles}{98}{section.7.2}%
+\contentsline {section}{\numberline {III.}Stockage, traçabilité et formats des alignements}{100}{section.7.3}%
+\contentsline {chapter}{\numberline {8}L’utilisation des alignements et l’inscription dans le Web de données}{105}{chapter.8}%
+\contentsline {section}{\numberline {I.}Un outil de visibilité et de valorisation scientifique}{105}{section.8.1}%
+\contentsline {subsection}{\numberline {1.}La publication et la valorisation sur Wikidata}{106}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {2.}La publication et la valorisation directement par l'institution}{108}{subsection.8.1.2}%
+\contentsline {section}{\numberline {II.}Correction et enrichissement des données institutionnelles}{112}{section.8.2}%
+\contentsline {section}{\numberline {III.}L'interopérabilité des référentiels internes et externes}{114}{section.8.3}%
+\contentsline {chapter}{Conclusion}{118}{chapter*.12}%
+\contentsline {part}{IV\hspace {1em}Annexes}{119}{part.4}%
+\contentsline {chapter}{\numberline {A}Liste des acronymes}{121}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Organigrammes concernant l'Établissement public du musée d'Orsay et du musée de l'Orangerie - Valéry Giscard d'Estaing}{125}{appendix.B}%
+\contentsline {section}{\numberline {I.}Organigramme général de l'EPMO}{125}{section.B.1}%
+\contentsline {section}{\numberline {II.}Organigramme de la direction de la conservation et des collections - Pôle ressources et recherches (Anonymisé)}{127}{section.B.2}%
+\contentsline {chapter}{\numberline {C}Extrait du code HTML de la page \url {https://data.bnf.fr/fr/ark:/12148/cb11907966z} dédiée à Victor Hugo}{129}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Modèle de données IFLA-LRM}{133}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Modèle de données de data.bnf.fr}{135}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Documentation de la base de données The Museum System du musée d'Orsay}{145}{appendix.F}%
+\contentsline {section}{\numberline {I.}Extrait du modèle de données concernant les liens vers la table \enquote {Constituents}}{145}{section.F.1}%
+\contentsline {chapter}{\numberline {G}Schéma décisionnel de validation de Mix'n'Match}{147}{appendix.G}%
+\contentsline {chapter}{\numberline {H}Schéma décisionnel de validation d'OpenRefine}{149}{appendix.H}%
+\contentsline {chapter}{\numberline {I}Documentation du processus d'alignement des entités personnes et institutions du musée d'Orsay}{151}{appendix.I}%
+\contentsline {section}{\numberline {I.}Schéma global du processus d'alignement des entités personnes et instituions}{153}{section.I.1}%
+\contentsline {section}{\numberline {II.}Modèle logique de la base de données principale de l'application 2AMO}{154}{section.I.2}%
+\contentsline {section}{\numberline {III.}Modèle de la table dédiée à l'affichage des données des entités TMS dans l'application}{155}{section.I.3}%
+\contentsline {chapter}{\numberline {J}Documentation de l'application 2AMO}{157}{appendix.J}%
+\contentsline {chapter}{\numberline {K}Code source de l'application 2AMO}{159}{appendix.K}%
+\contentsline {chapter}{\numberline {L}Requêtes SPARQL Wikidata l'interface de validation de 2AMO}{161}{appendix.L}%
+\contentsline {section}{\numberline {I.}Requête pour la récupération des données des candidats de nature \enquote {être humain} (Q5)}{161}{section.L.1}%
+\contentsline {section}{\numberline {II.}Requête pour la récupération des données des candidats qui ne sont pas de nature \enquote {être humain}}{165}{section.L.2}%

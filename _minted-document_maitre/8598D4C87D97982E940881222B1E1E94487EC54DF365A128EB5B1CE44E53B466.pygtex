@@ -1,0 +1,92 @@
+\begin{Verbatim}[commandchars=\\\{\}]
+		\PYG{n}{query\PYGZus{}autres} \PYG{o}{=} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+s2}{		SELECT ?item ?itemLabel}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?altLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?autresLabels)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?typeLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?types)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?entiteRemplaceeLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?entitesRemplacees)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?remplaceeParLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?remplaceeParx)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?paysLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?pays)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?siegeLabel; separator=\PYGZdq{}; \PYGZdq{}) AS ?sieges)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?fondationFormatee; separator=\PYGZdq{}; \PYGZdq{}) AS ?datesFondation)}
+\PYG{l+s+s2}{		(GROUP\PYGZus{}CONCAT(DISTINCT ?dissolutionFormatee; separator=\PYGZdq{}; \PYGZdq{}) AS ?datesDissolution)}
+\PYG{l+s+s2}{		?description}
+\PYG{l+s+s2}{		WHERE }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{				VALUES ?item }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{qid\PYGZus{}values\PYGZus{}autres}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item skos:altLabel ?altLabel.}
+\PYG{l+s+s2}{						FILTER(LANG(?altLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item wdt:P31 ?type.}
+\PYG{l+s+s2}{						?type rdfs:label ?typeLabel.}
+\PYG{l+s+s2}{						FILTER(LANG(?typeLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item wdt:P1365 ?entiteRemplacee.}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item wdt:P1366 ?remplaceePar.}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item wdt:P17 ?pays.}
+\PYG{l+s+s2}{						?pays rdfs:label ?paysLabel.}
+\PYG{l+s+s2}{						FILTER(LANG(?paysLabel) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item wdt:P159 ?siege.}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item p:P571 ?fondationStatement.}
+\PYG{l+s+s2}{						?fondationStatement psv:P571 ?fondationNode.}
+\PYG{l+s+s2}{						?fondationNode wikibase:timeValue ?dateFondation.}
+\PYG{l+s+s2}{						?fondationNode wikibase:timePrecision ?precisionFondation.}
+\PYG{l+s+s2}{						BIND(STR(?dateFondation) AS ?fondationStr)}
+\PYG{l+s+s2}{						BIND(}
+\PYG{l+s+s2}{						IF(?precisionFondation = 11,}
+\PYG{l+s+s2}{						CONCAT(SUBSTR(?fondationStr, 9, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?fondationStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?fondationStr, 1, 4)),}
+\PYG{l+s+s2}{						IF(?precisionFondation = 10,}
+\PYG{l+s+s2}{						CONCAT(SUBSTR(?fondationStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?fondationStr, 1, 4)),}
+\PYG{l+s+s2}{						IF(?precisionFondation = 9,}
+\PYG{l+s+s2}{						SUBSTR(?fondationStr, 1, 4),}
+\PYG{l+s+s2}{						\PYGZdq{}[date imprécise]\PYGZdq{}))) AS ?fondationFormatee)}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item p:P576 ?dissolutionStatement.}
+\PYG{l+s+s2}{						?dissolutionStatement psv:P576 ?dissolutionNode.}
+\PYG{l+s+s2}{						?dissolutionNode wikibase:timeValue ?dateDissolution.}
+\PYG{l+s+s2}{						?dissolutionNode wikibase:timePrecision ?precisionDissolution.}
+\PYG{l+s+s2}{						BIND(STR(?dateDissolution) AS ?dissolutionStr)}
+\PYG{l+s+s2}{						BIND(}
+\PYG{l+s+s2}{						IF(?precisionDissolution = 11,}
+\PYG{l+s+s2}{						CONCAT(SUBSTR(?dissolutionStr, 9, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?dissolutionStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?dissolutionStr, 1, 4)),}
+\PYG{l+s+s2}{						IF(?precisionDissolution = 10,}
+\PYG{l+s+s2}{						CONCAT(SUBSTR(?dissolutionStr, 6, 2), \PYGZdq{}/\PYGZdq{}, SUBSTR(?dissolutionStr, 1, 4)),}
+\PYG{l+s+s2}{						IF(?precisionDissolution = 9,}
+\PYG{l+s+s2}{						SUBSTR(?dissolutionStr, 1, 4),}
+\PYG{l+s+s2}{						\PYGZdq{}[date imprécise]\PYGZdq{}))) AS ?dissolutionFormatee)}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				OPTIONAL }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						?item schema:description ?description.}
+\PYG{l+s+s2}{						FILTER(LANG(?description) = \PYGZdq{}fr\PYGZdq{})}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{				}
+\PYG{l+s+s2}{				SERVICE wikibase:label }\PYG{l+s+se}{\PYGZob{}\PYGZob{}}
+\PYG{l+s+s2}{						bd:serviceParam wikibase:language \PYGZdq{}fr,mul,en\PYGZdq{}.}
+\PYG{l+s+s2}{						?item rdfs:label ?itemLabel.}
+\PYG{l+s+s2}{						?siege rdfs:label ?siegeLabel.}
+\PYG{l+s+s2}{						?entiteRemplacee rdfs:label ?entiteRemplaceeLabel.}
+\PYG{l+s+s2}{						?remplaceePar rdfs:label ?remplaceeParLabel.}
+\PYG{l+s+s2}{				}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{		}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}
+\PYG{l+s+s2}{		GROUP BY ?item ?itemLabel ?description}
+\PYG{l+s+s2}{		\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\end{Verbatim}

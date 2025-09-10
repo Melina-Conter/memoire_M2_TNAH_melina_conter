@@ -1,0 +1,107 @@
+\begin{Verbatim}[commandchars=\\\{\}]
+	\PYG{p}{\PYGZlt{}}\PYG{n+nt}{script} \PYG{n+na}{type}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}application/ld+json\PYGZdq{}}\PYG{p}{\PYGZgt{}}
+\PYG{+w}{	}\PYG{p}{\PYGZob{}}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}@context\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://schema.org/\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}@type\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Person\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}@id\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}https://data.bnf.fr/ark:/12148/cb11907966z\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Victor Hugo (1802\PYGZhy{}1885)\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}alternateName\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{p}{[}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Victor\PYGZhy{}Marie Hugo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Vittor Hugo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Vittorio Hugo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Vi\PYGZbs{}u0301kto\PYGZbs{}u0304r Ougko\PYGZbs{}u0304\PYGZbs{}u0301\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Vi\PYGZbs{}u0301kto\PYGZbs{}u0304r Hougko\PYGZbs{}u0304\PYGZbs{}u0301\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u0392\PYGZbs{}u03af\PYGZbs{}u03ba\PYGZbs{}u03c4\PYGZbs{}u03c9\PYGZbs{}u03c1 \PYGZbs{}u039f\PYGZbs{}u03c5\PYGZbs{}u03b3\PYGZbs{}u03ba\PYGZbs{}u03ce\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u0392\PYGZbs{}u03af\PYGZbs{}u03ba\PYGZbs{}u03c4\PYGZbs{}u03c9\PYGZbs{}u03c1 \PYGZbs{}u039f\PYGZbs{}u1f51\PYGZbs{}u03b3\PYGZbs{}u03ba\PYGZbs{}u03ce\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Yu guo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}zh\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Yuguo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}zh\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u96e8\PYGZbs{}u679c\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}zh\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Viktor G\PYGZbs{}u00fbgo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}ru\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u0412\PYGZbs{}u0438\PYGZbs{}u043a\PYGZbs{}u0442\PYGZbs{}u043e\PYGZbs{}u0440 \PYGZbs{}u0413\PYGZbs{}u044e\PYGZbs{}u0433\PYGZbs{}u043e\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}ru\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}V\PYGZbs{}u00ecktor G\PYGZbs{}u00fbgo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}uk\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u0412\PYGZbs{}u0456\PYGZbs{}u043a\PYGZbs{}u0442\PYGZbs{}u043e\PYGZbs{}u0440 \PYGZbs{}u0413\PYGZbs{}u044e\PYGZbs{}u0433\PYGZbs{}u043e\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}uk\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Viktor\PYGZhy{}Mari G\PYGZbs{}u00fbgo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}ru\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u0412\PYGZbs{}u0438\PYGZbs{}u043a\PYGZbs{}u0442\PYGZbs{}u043e\PYGZbs{}u0440\PYGZhy{}\PYGZbs{}u041c\PYGZbs{}u0430\PYGZbs{}u0440\PYGZbs{}u0438 \PYGZbs{}u0413\PYGZbs{}u044e\PYGZbs{}u0433\PYGZbs{}u043e\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@language\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}ru\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{}}
+\PYG{+w}{		}\PYG{p}{],}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}birthDate\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}26\PYGZhy{}02\PYGZhy{}1802\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@type\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}date\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}birthPlace\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Paris\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}deathDate\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@value\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}22\PYGZhy{}05\PYGZhy{}1885\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{			}\PYG{l+s+s2}{\PYGZdq{}@type\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}date\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{\PYGZcb{},}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}deathPlace\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Paris, 16e arrondissement (France)\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}gender\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}male\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}description\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}u00c9crivain. \PYGZhy{} Artiste graphiste, auteur de lavis. \PYGZhy{} Homme politique, d\PYGZbs{}u00e9put\PYGZbs{}u00e9 de la Seine (1848\PYGZhy{}1871) et s\PYGZbs{}u00e9nateur de la Seine (1876\PYGZhy{}1885). \PYGZhy{} Membre de l\PYGZsq{}Institut, Acad\PYGZbs{}u00e9mie fran\PYGZbs{}u00e7aise (\PYGZbs{}u00e9lu en 1841). \PYGZhy{} Officier de la L\PYGZbs{}u00e9gion d\PYGZsq{}honneur (1837)\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}image\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://commons.wikimedia.org/wiki/Special:FilePath/Victor\PYGZus{}Hugo\PYGZus{}001.jpg?width=300\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}nationality\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}France\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}sameAs\PYGZdq{}}\PYG{o}{:}\PYG{+w}{ }\PYG{p}{[}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://datos.bne.es/resource/XX874892\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://fr.dbpedia.org/resource/Victor\PYGZus{}Hugo\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://d\PYGZhy{}nb.info/gnd/118554654\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://www.idref.fr/026927608\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}https://imslp.org/wiki/Category:Hugo,\PYGZus{}Victor\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://isni.org/isni/0000000121200982\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://id.loc.gov/authorities/n79091479\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}https://musicbrainz.org/artist/c0c99c8f\PYGZhy{}4779\PYGZhy{}4c35\PYGZhy{}9497\PYGZhy{}67d60a73310a\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}https://www.persee.fr/authority/30997\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}10083\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}https://francearchives.gouv.fr/agent/130963047\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://viaf.org/viaf/9847974\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://wikidata.org/entity/Q535\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{		}\PYG{l+s+s2}{\PYGZdq{}http://fr.wikipedia.org/wiki/Victor\PYGZus{}Hugo\PYGZdq{}}
+\PYG{+w}{		}\PYG{p}{]}
+\PYG{+w}{	}\PYG{p}{\PYGZcb{}}
+\PYG{+w}{	}\PYG{p}{\PYGZlt{}/}\PYG{n+nt}{script}\PYG{p}{\PYGZgt{}}
+	
+\end{Verbatim}

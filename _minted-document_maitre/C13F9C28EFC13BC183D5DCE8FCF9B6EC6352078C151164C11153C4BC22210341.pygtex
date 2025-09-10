@@ -1,0 +1,29 @@
+\begin{Verbatim}[commandchars=\\\{\}]
+\PYG{+w}{  }\PYG{n+nt}{\PYGZdq{}skos:exactMatch\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{p}{[}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://www.idref.fr/027121577\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://fr.dbpedia.org/resource/George\PYGZus{}Sand\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}https://musicbrainz.org/artist/f87a86ff\PYGZhy{}1911\PYGZhy{}475f\PYGZhy{}ab97\PYGZhy{}b011af7f6008\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}https://francearchives.gouv.fr/agent/19284274\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://isni.org/isni/0000000121309531\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://wikidata.org/entity/Q3816\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://fr.wikipedia.org/wiki/George\PYGZus{}Sand\PYGZdq{}}
+\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZob{}}
+\PYG{+w}{	}\PYG{n+nt}{\PYGZdq{}@id\PYGZdq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}http://viaf.org/viaf/46766944/\PYGZdq{}}
+\PYG{p}{\PYGZcb{}}
+\PYG{p}{]}\PYG{+w}{	}
+\PYG{+w}{	}
+\end{Verbatim}
